@@ -8,9 +8,9 @@
 
 ![Old Hyrule sinks beneath the sea](../../assets/scenes/hyrule-flood.webp)
 
-In the era Zelda remained in after sending Link away, people still remember the Hero of Time's victory. When Ganondorf returns from his prison, they wait for the old hero to come back. He never does. Unable to repel Ganondorf, the kingdom appeals to the gods.
+In the era Zelda remained in after sending Link away, the people remembered the Hero of Time's victory. When Ganondorf breaks free, they wait for the old hero and hear only the approaching army. Unable to stop the disaster, the survivors follow the gods' guidance and flee to the mountaintops.
 
-Before the flood rises over Old Hyrule, some of its people reach the mountaintops. Those peaks become the islands of the Great Sea. The kingdom below is sealed beneath the waves. On Outset Island, children of a certain age still wear green in memory of the Hero of Time, although the war behind the custom has become a legend.
+The waters rise over the cities and bury the kingdom. The old summits become the islands of the Great Sea. Outset Island still gives children green clothes when they come of age, in memory of a war nobody there remembers firsthand.
 
 ### 02 · Link pursues the giant bird
 
@@ -20,25 +20,41 @@ On the day Link puts on the green clothes, an enormous bird drops a pirate capta
 
 A talking boat called the King of Red Lions rescues him. It gives Link the Wind Waker to conduct the wind and guides him to three pearls scattered across the islands. The path to the kingdom under the sea opens. Link draws the Master Sword, returns to the fortress, and finally helps Tetra and her crew take the kidnapped girls to safety.
 
-### 03 · The king reaches the Triforce first
+### 03 · Beneath the sea, Tetra learns her other name
+
+![Beneath the sea, Tetra learns her other name](../../assets/scenes/tetra-heritage.png)
+
+After another encounter at the Forsaken Fortress, the King of Red Lions takes Link and Tetra to the castle beneath the sea. There he appears as King Daphnes and draws Tetra's attention to her pendant. It holds part of the Triforce of Wisdom. The king gives her the missing piece, making it whole.
+
+The pirate captain learns that she is the royal heir and the Zelda of this age. She remains for a time in the sealed castle to keep Wisdom safe. Link returns above the waves to find new sages to restore the Master Sword and to recover the scattered Triforce of Courage.
+
+### 04 · The king reaches the Triforce first
 
 ![The king reaches the Triforce first](../../assets/scenes/king-last-wish.jpg)
 
-Below the sea, the King of Red Lions reveals that he is King Daphnes, the last monarch of Old Hyrule. The pendant Tetra inherited from her mother is part of the Triforce of Wisdom. Daphnes gives her its other half and reveals her royal ancestry. The Master Sword has lost its power, so Link awakens new sages to restore the blade and gathers the scattered pieces of the Triforce of Courage.
+Ganondorf finds Tetra and draws her and Link to the tower in the old kingdom. The three pieces of the Triforce gather before him. He wants to claim Hyrule for himself, but the king touches the relic first and asks it to give the old kingdom to the waters and the future to the children.
 
-Ganondorf takes Tetra and brings all three pieces together on a tower above the old kingdom. Daphnes touches the Triforce first. He asks it to wash away Old Hyrule and give the children a future. Link and Tetra defeat Ganondorf together. The king remains below, while the two return to the surface and sail in search of a new land.
+As the sea rushes down, Tetra uses her bow to open gaps in Ganondorf's guard. She and Link prevail. The king stays in the old city as they are carried back to the surface. The pirates' ship is waiting, and the land they will settle is somewhere beyond the horizon.
 
 ## Phantom Hourglass
 
-### 04 · The Ghost Ship takes Tetra
+### 05 · The Ghost Ship takes Tetra
 
 ![The Ghost Ship takes Tetra](../../assets/official/phantom-hourglass.webp)
 
-Tetra's crew is still at sea when it comes upon a Ghost Ship said to take anyone who boards it. Tetra goes first to investigate. A scream is the last the others hear of her. Link tries to follow and falls into the sea, washing ashore on an unfamiliar island. The fairy Ciela helps him find a captain named Linebeck.
+The crew sailing in search of a new continent enters dense fog. A battered vessel pulls alongside. Tetra jumps aboard and vanishes after a scream. Link follows, misses the deck, and is carried by the current to an unfamiliar island.
 
-Linebeck is initially interested in the treasure the Ghost Ship might hold. To find it, the party needs charts and leads from across the ocean. The Temple of the Ocean King drains the life of anyone who enters, but the Phantom Hourglass and its Sand of Hours can protect Link for a while. As he charts the ship's movements, he reaches deeper into the temple.
+The fairy Ciela takes him to the local residents, where he meets Linebeck. The captain sees the Ghost Ship as a source of treasure, while Link is looking for the person left aboard. Their reasons differ, but the first chart they need is in the same place.
 
-### 05 · The fight beyond the hourglass
+### 06 · The Temple of the Ocean King lends Link time
+
+![The Temple of the Ocean King lends Link time](../../assets/scenes/ocean-king-temple.png)
+
+Link obtains the Phantom Hourglass in the Ocean King's temple. A curse there drains the life of intruders. The Sand of Hours gives him time to find locks and charts, though the patrolling Phantoms still drive him into safe zones to plan the next step.
+
+Each clue brought back from the sea lets him go deeper into the temple. Ciela's recovered power becomes bound up with the hourglass, and it is the same object he eventually needs to forge a blade that can hurt Bellum.
+
+### 07 · The fight beyond the hourglass
 
 ![The fight beyond the hourglass](../../assets/scenes/phantom-bellum.png)
 
@@ -48,7 +64,7 @@ The battle moves from the temple to the sea, where Bellum possesses Linebeck. Ci
 
 ## Spirit Tracks
 
-### 06 · The railway of the new Hyrule
+### 08 · The railway of the new Hyrule
 
 ![The railway of the new Hyrule](../../assets/scenes/new-hyrule-rail.webp)
 
@@ -56,7 +72,9 @@ Tetra's party eventually founds a kingdom on a new continent. The tracks there a
 
 Once they leave by train, a royal chancellor turns against them and takes Zelda's body as a vessel for Malladus. She wakes as a spirit and discovers that Link can see and hear her. Their journey to the tower now has two purposes: recovering her body and restoring the tracks that keep the Demon King asleep.
 
-### 07 · Zelda keeps fighting as a spirit
+When the tracks disappear, the regional temples lose their connection to the tower. New Hyrule faces trouble in several regions at once. Every link Link restores across the network also repairs part of the seal that held the Demon King.
+
+### 09 · Zelda keeps fighting as a spirit
 
 ![Zelda keeps fighting as a spirit](../../assets/scenes/spirit-king.webp)
 
@@ -78,6 +96,8 @@ Malladus rises in Zelda's body. A former accomplice of the enemy helps them free
 ![A player-captured nighttime scene from The Wind Waker](../../assets/forum/wind-waker-night.jpg)
 
 ## Images and References
+
+[Phantom Hourglass instruction booklet](https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_ds_21/Manual_NintendoDS_TheLegendOfZeldaPhantomHourglass_EN.pdf)
 
 [Nintendo’s Wind Waker story](https://www.nintendo.co.jp/ngc/gzlj/gaiyo/butai/index.html) · [Nintendo’s Phantom Hourglass story](https://www.nintendo.co.jp/ds/azej/story/index.html) · [Nintendo’s Spirit Tracks story](https://www.nintendo.co.jp/ds/bkij/bouken/index.html)
 

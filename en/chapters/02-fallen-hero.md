@@ -12,25 +12,41 @@ This branch begins with the Hero of Time's defeat. Ganondorf takes the other two
 
 Those who enter fail to return, and the realm's darkness starts to spread into Hyrule. The royal knights hold off the invaders while the sages seal the passage. Their struggle becomes known as the Imprisoning War. By the opening of A Link to the Past, the war is distant history, but the kingdom still depends on the seal.
 
-### 02 · The pyramid of the Dark World
+### 02 · After the storm, Zelda reaches the Sanctuary
+
+![After the storm, Zelda reaches the Sanctuary](../../assets/scenes/alttp-sanctuary.png)
+
+On a stormy night, Zelda calls for help from her cell. Link follows his uncle into the castle, takes the sword and shield from the dying man, and reaches the dungeon. He leads Zelda through a hidden passage into the Sanctuary.
+
+Agahnim is weakening the seal by sending the sages' descendants into the Dark World. Link journeys from the Sanctuary to temples in the east, the desert, and the mountains to collect three pendants. The relics let him draw the Master Sword from the forest. Agahnim has already found the Sanctuary by the time Link returns.
+
+### 03 · The pyramid of the Dark World
 
 ![The pyramid of the Dark World](../../assets/official/link-to-the-past.webp)
 
-On a rainy night, Zelda calls to Link from a dungeon beneath Hyrule Castle. Following his uncle into the castle, Link takes her to the Sanctuary. He learns that the court wizard Agahnim is sending the sages' descendants into the Dark World. Before Link can confront him, he needs three Pendants to draw the Master Sword.
+Agahnim sends Zelda into the Dark World, and Link crosses into that distorted version of Hyrule. Forests, wetlands, and peaks echo the landscape of home, but lead to dungeons holding the sages' descendants. He frees them and, with their aid, opens the way to the enemy's stronghold.
 
-Agahnim eventually sends Zelda into the Dark World as well. Link follows into a distorted reflection of Hyrule and frees seven imprisoned maidens. With their help he enters Agahnim's tower. When the wizard falls, Ganon emerges as the power behind him. Link defeats Ganon in the pyramid and uses the Triforce to restore the people and places damaged by his rule.
+When Agahnim falls, the power controlling him reveals itself as Ganon and flees to the pyramid. Link pursues him and defeats him with sword and Silver Arrows. With the Triforce in his hands, Link wishes away the damage Ganon did and restores peace to Hyrule.
 
-### 03 · After the storm, Koholint Island
+### 04 · After the storm, Koholint Island
 
 ![After the storm, Koholint Island](../../assets/official/links-awakening.webp)
 
-After training abroad, Link is shipwrecked on his way home. Marin nurses him on Koholint Island. An owl tells him there is a way off the island: find eight instruments and use them to wake the Wind Fish inside the egg on the mountain. Marin loves to sing and dreams of seeing what lies beyond the shore.
+Returning from training abroad, Link is shipwrecked on Koholint. Marin takes him from the beach to her village and sings the island's song. An owl tells him that an egg on the central mountain holds the sleeping Wind Fish, and that waking it will let him leave.
 
-While gathering the instruments, Link learns that the entire island exists inside the Wind Fish's dream. The Nightmares in the egg intend to keep the dream going. Link defeats them and plays the instruments. The Wind Fish wakes, and the island and the people Link met disappear. He comes to on wreckage in the open sea and sees the Wind Fish fly overhead.
+Link searches the island's dungeons for eight instruments. Marin sings to wake a walrus blocking his way and speaks of wanting to fly beyond the shore like a gull. For her, the sea promises a journey. For Link, each step toward the egg brings him closer to a truth that could erase the island.
+
+### 05 · At the egg, Link plays the last song
+
+![At the egg, Link plays the last song](../../assets/scenes/wind-fish-egg.png)
+
+The Nightmares oppose Link because they know their world is the Wind Fish's dream. The island will disappear when its dreamer wakes. Link carries eight instruments up the mountain and plays at the egg, opening a way into the last layer of the dream.
+
+After he defeats the Nightmares inside, the Wind Fish wakes. The village, the dungeons, and Marin fade from view. All that remains beneath Link is wreckage afloat on the sea, and above him the Wind Fish flies past.
 
 ## The Oracle Games and Lorule
 
-### 04 · The seasons fall out of order in Holodrum
+### 06 · The seasons fall out of order in Holodrum
 
 ![The seasons fall out of order in Holodrum](../../assets/scenes/oracle-seasons.png)
 
@@ -38,15 +54,23 @@ The Triforce sends Link to Holodrum, where he meets Din, a dancer traveling with
 
 Link retrieves the Rod of Seasons below ground. Raising snowbanks and making vines grow opens paths into dungeons across Holodrum. The Essences of Nature help him reach Onox's stronghold, where he defeats Onox's dragon form and frees Din. Holodrum recovers, but the damage has already supplied part of the power for Twinrova's ritual.
 
-### 05 · Labrynna's past is rewritten
+### 07 · Labrynna's past is rewritten
 
 ![Labrynna's past is rewritten](../../assets/scenes/oracle-ages.png)
 
-In Labrynna, the singer Nayru is also an oracle. Veran possesses her, uses Nayru's power to reach the past, and manipulates the queen of that era into building a tower. Link watches things disappear from the present as history is changed. With the Harp of Ages, he travels between two eras to free Nayru and repair the lives that have been altered.
+Veran possesses Nayru in Labrynna and uses the Oracle of Ages' power to reach the past. She persuades the queen of that era to raise a tower. In the present, people disappear in front of Link. A change in the past is enough to erase their lives.
 
-Defeating Veran can lead to the ending shared by the two Oracle games. Once the disasters have lit the ritual flames, Twinrova abducts Zelda to sacrifice her and revive Ganon. Link intervenes, and the witches sacrifice themselves instead. The resurrected Ganon has lost his reason. Link defeats him and gets Zelda to safety. Either game can be played first to reach this linked ending.
+Link travels between eras with the Harp of Ages, searching for the Essences of Time. He frees Nayru, only for Veran to possess the queen and press on with the tower. He defeats her inside it, freeing both ages of Labrynna. Its ordeal and Holodrum's still point to the same plan.
 
-### 06 · Lorule lies beyond the wall
+### 08 · The two Oracle adventures converge at one altar
+
+![The two Oracle adventures converge at one altar](../../assets/scenes/oracle-rite.png)
+
+Either Oracle adventure can be played first. Playing them as a linked story opens this final battle. The havoc Onox and Veran wreaked supplies the fires Twinrova need for their ritual. The witches abduct Zelda to sacrifice her and bring Ganon back.
+
+Link reaches the altar in time to stop them. Twinrova sacrifice themselves instead and manage to resurrect a Ganon who has lost his reason. Link defeats him and takes Zelda to safety, bringing the two lands' troubles to a common end.
+
+### 09 · Lorule lies beyond the wall
 
 ![Lorule lies beyond the wall](../../assets/scenes/lorule-palace.webp)
 
@@ -56,7 +80,7 @@ Hilda's royal house destroyed its own Triforce to end the wars over it, but with
 
 ## From Tri Force Heroes to Echoes of Wisdom
 
-### 07 · Three heroes lift the curse
+### 10 · Three heroes lift the curse
 
 ![Three heroes lift the curse](../../assets/official/triforce-heroes.webp)
 
@@ -64,17 +88,27 @@ Several years after the events in Lorule, the same Link reaches Hytopia, a kingd
 
 Link teams up with two other heroes. They stack themselves to reach high enemies and wear outfits that give them different abilities. The three defeat the witch and collect the materials for an outfit that will break her curse. When they bring it back, Styla can finally remove the clothes the witch forced her to wear.
 
-### 08 · Zelda takes up the search
+The curse changes the whole kingdom. Citizens put away their finery while Styla stays in her room. Making a new outfit becomes part of the heroes' task, and when they bring back the materials, the princess is finally free to choose what she wears.
+
+### 11 · Zelda takes up the search
 
 ![Zelda takes up the search](../../assets/scenes/zelda-rifts.webp)
 
-Link saves Zelda from Ganon, then vanishes into a rift. The rifts swallow the king and his advisers too, and impostors put Zelda in a cell. A creature named Tri gives her a rod with which she can copy objects and monsters. She uses those echoes to escape to the Still World and helps Tri free companions trapped there.
+Link frees Zelda and vanishes into a rift. The rifts swallow the king and his advisers too, leaving impostors to imprison the princess. Tri gives her a staff that can copy the objects and monsters she encounters. Zelda builds her own route out of the castle.
 
-Following the rifts across the regions of Hyrule leads Zelda to Null, a being that wants to return everything to nothingness. It even assumes her appearance to pursue the sacred power. Zelda finds Link and gives him back his sword. He fights beside her while she uses echoes and Bind to create openings. They stop the force behind the rifts, and the lost land and people return.
+She enters the Still World beyond the rifts, frees Tri's trapped companions, and begins mending the tears. The disasters in the Gerudo Desert and Zora waters point to the same source. After rescuing her father, she keeps looking for Link and the people still missing.
+
+### 12 · Deep in the rift, Zelda and Link fight together
+
+![Deep in the rift, Zelda and Link fight together](../../assets/scenes/nulls-body.png)
+
+Null opened the rifts to return the world the goddesses made to nothing. It creates a copy of Zelda in an effort to claim the sacred power. Zelda defeats her impostor, frees Link, and returns his sword.
+
+They enter Null's body together. Link cuts a path forward while Zelda uses echoes and Bind to shift obstacles and hold enemies in place. Each helps the other reach places they could not cross alone. They stop the source of the rifts, and the people who disappeared return home.
 
 ## Two Adventures in a Declining Kingdom
 
-### 09 · Ganon on Death Mountain
+### 13 · Ganon on Death Mountain
 
 ![Ganon on Death Mountain](../../assets/official/zelda-nes.webp)
 
@@ -82,13 +116,17 @@ Hyrule has dwindled since its more prosperous days. Ganon invades and takes the 
 
 The traveler who rescues Impa is Link. He recovers the eight fragments and reassembles the Triforce of Wisdom, opening the way into the last dungeon on Death Mountain. Ganon vanishes from sight during the fight. Link forces him to reappear and finishes him with a Silver Arrow. Zelda is freed, and the kingdom reclaims both pieces of the Triforce.
 
-### 10 · Another princess still sleeps
+At the beginning of this story, the kingdom knows the whereabouts of only two pieces. Link's victory at Death Mountain ends the immediate war but leaves the question the next game answers: what became of the Courage hidden by a former king?
+
+### 14 · Another princess still sleeps
 
 ![Another princess still sleeps](../../assets/official/zelda-ii.webp)
 
 Years later, a mark appears on Link's hand. Impa takes him into a hidden room where a Zelda from a distant era is asleep. She refused to reveal where the Triforce of Courage was hidden, and a magician put her under a spell. A scroll explains that a former king hid Courage in the Great Palace and that six palaces must be unsealed before Link may enter.
 
 Link leaves with six crystals. Ganon's followers hunt him in the hope that his blood can bring their master back. Link places the crystals after overcoming each palace guardian and finally faces his own shadow in the Great Palace. He wins the Triforce of Courage, reunites the three pieces, and breaks the sleeping princess's curse.
+
+In the final duel in the Great Palace, Link's opponent takes his own shape. With the six seals removed, the remaining obstacle is a test the old king left for the next hero to face in person.
 
 ## Cast
 
@@ -104,6 +142,8 @@ Link leaves with six crystals. Ganon's followers hunt him in the hope that his b
 | <img src="../../assets/official/zelda-nes.webp" height="105" alt="Ganon (The Legend of Zelda)"><br><strong>Ganon (The Legend of Zelda)</strong><br><sub>Seizes the Triforce of Power and imprisons Zelda. Link confronts him on Death Mountain.</sub> |   |   |
 
 ## Images and References
+
+[Nintendo’s guide to linking the Oracle games](https://www.nintendo.com/us/whatsnew/july-update-two-game-boy-games-are-now-available-for-nintendo-switch-online-members/)
 
 [A Link to the Past manual](https://www.nintendo.co.jp/clvs/manuals/common/pdf/CLV-P-SAAEE.pdf) · [Link’s Awakening official site](https://zelda.nintendo.com/links-awakening/) · [Oracle of Seasons manual](https://www.nintendo.co.jp/data/software/manual/man_qacj.pdf) · [Oracle of Ages manual](https://www.nintendo.co.jp/data/software/manual/man_qadj.pdf) · [Nintendo’s A Link Between Worlds story](https://www.nintendo.com/en-gb/News/2013/November/Two-worlds-collide-in-The-Legend-of-Zelda-A-Link-Between-Worlds-on-Nintendo-3DS-out-November-22nd-825297.html) · [Echoes of Wisdom developer interview](https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-13-the-legend-of-zelda-echoes-of-wisdom-part-1/) · [Nintendo’s Adventure of Link story](https://www.nintendo.com/jp/software/zelda2/index.html) · [r/truezelda discussion of Oracle chronology](https://www.reddit.com/r/truezelda/comments/15beuov)
 

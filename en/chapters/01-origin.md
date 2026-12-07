@@ -8,25 +8,25 @@
 
 ![The goddesses leave the Triforce](../../assets/official/ocarina-triforce.webp)
 
-Din shapes the land, Nayru gives it order, and Farore brings it to life. Where the three goddesses depart, they leave the Triforce in Hylia's care. If the first person to touch it lacks a balance of power, wisdom, and courage, it splits. The person keeps only the piece they value most.
+Din shapes the land, Nayru gives it order, and Farore brings forth life. Before they depart, they leave the Triforce with Hylia. The complete relic grants a wish. If the first person to touch it cannot balance power, wisdom, and courage, it splits, leaving that person only the part they value most.
 
-Demise and his army later emerge through a fissure in the earth. Hylia sends the surviving humans and the Triforce above the clouds. She stays on the surface and joins the peoples still able to fight, sealing Demise away. The seal buys her time to prepare for his return.
+Demise leads an army out of a fissure to seize it. Hylia raises the survivors and the land bearing the Triforce into the sky, then fights beside the peoples on the surface to seal him. The seal buys time. She prepares a spirit who can guide a future hero and makes plans for a mortal life of her own.
 
-### 02 · The legend of the surface war
+### 02 · The Wing Ceremony on Skyloft
 
-![The legend of the surface war](../../assets/scenes/skyward-legend.webp)
+![The Wing Ceremony on Skyloft](../../assets/scenes/wing-ceremony.png)
 
-The surface war becomes a story passed down on the islands above. On Skyloft, people fly between islands on great birds called Loftwings. Link and Zelda grow up there together. Link must enter the Wing Ceremony to become a knight, and he wins the race after Zelda helps him find his missing Loftwing.
+Generations later, few people on the floating islands believe there is land beneath the clouds. Link and Zelda grow up together at the Knight Academy. On the day of the Wing Ceremony, Link's crimson Loftwing goes missing. With Zelda's help he frees it from a cave behind a waterfall, makes it to the race, and claims the bird statuette in flight.
 
-Later, the two fly out together. A storm snatches Zelda from the sky and drags her toward the land they know only from the old stories.
+Playing the part of the goddess, Zelda gives him a sailcloth as his prize. The two take their Loftwings out again after the ceremony. A storm interrupts the flight, sweeping Zelda through the clouds toward the surface neither of them has seen.
 
 ### 03 · From Skyloft to the surface
 
-![From Skyloft to the surface](../../assets/scenes/skyloft-fall.webp)
+![From Skyloft to the surface](../../assets/scenes/goddess-sword.jpg)
 
-That night, Fi leads Link inside the Goddess Statue, where he draws the Goddess Sword. She guides him below the clouds to Faron Woods, Eldin Volcano, and the Lanayru Desert. Each region brings him closer to Zelda, but she has always moved on by the time he arrives.
+On the night Zelda disappears, Link follows Fi's voice into the Goddess Statue and draws the Goddess Sword. Fi helps him interpret the tablets that open routes to Faron Woods, Eldin Volcano, and the Lanayru Desert. Every step brings him closer to Zelda, but she has a journey of her own.
 
-Zelda has a journey of her own. With Impa at her side, she visits sacred springs and starts to remember her connection to Hylia. Ghirahim tracks them, intending to use her to break the seal on Demise. When he catches up in Lanayru, Zelda and Impa escape through a Gate of Time and destroy it behind them.
+Impa takes Zelda to sacred springs, where she begins to remember the task Hylia left her. Ghirahim tries to take her as a sacrifice to break the seal and corners them in Lanayru. Link buys them enough time to escape through a Gate of Time and destroy the entrance. Before going, Zelda entrusts him with the Goddess's Harp.
 
 ### 04 · The Master Sword
 
@@ -46,6 +46,8 @@ The Minish once gave a hero a sword and a golden light with which to drive back 
 
 Link must reach the Minish, whom only children can see. He meets Ezlo, Vaati's former teacher, now turned into a cap that helps Link shrink. With four elemental powers, Link restores the sacred sword. Vaati discovers the Light Force within the princess and starts draining it from her. Link fights into the transformed castle, defeats him, and frees Zelda from the curse.
 
+Vaati was Ezlo's student. He stole the wishing cap his teacher made and turned his ambition into power. Ezlo loses his own form in the process. He understands why Link must reforge the sword before Vaati can take the princess's power.
+
 ### 06 · Four heroes draw the sword
 
 ![Four heroes draw the sword](../../assets/official/four-swords.webp)
@@ -53,6 +55,8 @@ Link must reach the Minish, whom only children can see. He meets Ezlo, Vaati's f
 A later legend remembers a hero who could divide into four. He sealed Vaati, a wind sorcerer who abducted young women, inside the Four Sword. When Zelda and Link go to inspect the sword, Vaati breaks free and carries her off to his palace.
 
 With guidance from fairies, Link draws the blade and splits into four. The heroes sometimes have to act simultaneously from different places and sometimes have to work together to move obstacles or fight. After passing the fairies' trials, they reach Vaati's refuge and save Zelda. The sword returns to its sanctuary with Vaati sealed inside, until it is drawn again on the Child timeline.
+
+Before reaching the stronghold, the four collect keys from the fairies of three areas. They can act on their own or open paths for one another, a form of teamwork that returns in Four Swords Adventures on the Child Timeline.
 
 ## Ocarina of Time and the Three Timelines
 
@@ -68,11 +72,19 @@ In the castle courtyard, Zelda points out Ganondorf through a window as he pledg
 
 ![The Door of Time opens](../../assets/scenes/door-of-time.webp)
 
-Zelda flees the castle with her attendant and throws Link the Ocarina of Time as she passes. In the Temple of Time, he sets out all three stones and opens the door with the ocarina. Drawing the Master Sword puts him to sleep for seven years. Ganondorf follows him into the Sacred Realm and claims the Triforce of Power, while Wisdom and Courage go to Zelda and Link.
+As Zelda is led away from the castle, she throws the Ocarina of Time to Link. She also leaves him the song that opens the Door of Time. In the temple, he places the three Spiritual Stones and plays it. The door opens onto the Master Sword.
 
-Link wakes to find the town in ruins. A stranger named Sheik teaches him songs and sends him back to the regions of Hyrule to awaken the sages who can help seal Ganondorf. After Link's old friends assume their new duties, Sheik reveals herself as Zelda. The revelation exposes her whereabouts, and Ganondorf takes her to his castle.
+The sword accepts Link, but keeps its young wielder asleep in the Sacred Realm for seven years. Ganondorf has followed him inside. The divided Triforce grants him Power, while Zelda receives Wisdom and Link receives Courage. By the time Link wakes, Ganondorf has had seven years to transform the kingdom.
 
-### 09 · One last look before the split
+### 09 · Seven years later, the sages awaken
+
+![Seven years later, the sages awaken](../../assets/scenes/chamber-of-sages.png)
+
+In the Temple of Light, the first sage tells Link how little remains of the Hyrule he remembers. A stranger calling himself Sheik teaches the adult Link songs that lead to temples in the forest, volcano, lake, graveyard, and desert. In each of them is a sage who can help seal Ganondorf.
+
+A friend from the forest, a Goron chief he once helped, and a Zora princess he once rescued all take up new duties. After the sages awaken, Sheik reveals in the Temple of Time that he is Zelda in disguise. Ganondorf discovers her whereabouts and takes her to his castle.
+
+### 10 · One last look before the split
 
 ![One last look before the split](../../assets/scenes/timeline-fork.jpg)
 
@@ -91,7 +103,7 @@ Zelda plays the Ocarina of Time and returns Link to his childhood. In one era, H
 | <img src="../../assets/characters/link-skyward.webp" height="105" alt="Link (Skyward Sword)"><br><strong>Link (Skyward Sword)</strong><br><sub>Zelda&#x27;s childhood friend in Skyloft. His search for her leads him to forge the Master Sword.</sub> | <img src="../../assets/characters/ezlo.webp" height="105" alt="Ezlo"><br><strong>Ezlo</strong><br><sub>A Minish craftsman turned into a cap who helps Link restore the sacred blade.</sub> | <img src="../../assets/official/four-swords.webp" height="105" alt="Vaati"><br><strong>Vaati</strong><br><sub>The sorcerer who breaks the sacred blade and later escapes his seal in the Four Sword.</sub> |
 | <img src="../../assets/characters/link-oot.webp" height="105" alt="Link (Ocarina of Time)"><br><strong>Link (Ocarina of Time)</strong><br><sub>The Hero of Time leaves Kokiri Forest, sleeps for seven years, and faces Ganondorf as an adult.</sub> | <img src="../../assets/characters/navi.webp" height="105" alt="Navi"><br><strong>Navi</strong><br><sub>The fairy who accompanies Link out of the forest and guides him through Hyrule.</sub> | <img src="../../assets/characters/sheik.webp" height="105" alt="Sheik / Zelda (Ocarina of Time)"><br><strong>Sheik / Zelda (Ocarina of Time)</strong><br><sub>In the Adult era, Zelda takes on the identity of Sheik and helps Link awaken the sages.</sub> |
 | <img src="../../assets/official/ocarina-ganondorf.webp" height="105" alt="Ganondorf (Ocarina of Time)"><br><strong>Ganondorf (Ocarina of Time)</strong><br><sub>A Gerudo leader who seeks the Sacred Realm and rules Hyrule with the Triforce of Power.</sub> | <img src="../../assets/characters/zelda-oot.webp" height="105" alt="Young Zelda (Ocarina of Time)"><br><strong>Young Zelda (Ocarina of Time)</strong><br><sub>She meets Link at the castle and tries to protect the Sacred Realm before Ganondorf reaches it.</sub> | <img src="../../assets/characters/impa-skyward.webp" height="105" alt="Impa (Skyward Sword)"><br><strong>Impa (Skyward Sword)</strong><br><sub>A Sheikah warrior sent by Hylia to guard Zelda. She stays behind to watch over the Gate of Time and the Master Sword.</sub> |
-| <img src="../../assets/characters/deku-tree-oot.webp" height="105" alt="Great Deku Tree (Ocarina of Time)"><br><strong>Great Deku Tree (Ocarina of Time)</strong><br><sub>Guardian of Kokiri Forest. Before dying, he entrusts Link with a Spiritual Stone and sends him to find Zelda.</sub> |   |   |
+| <img src="../../assets/characters/deku-tree-oot.webp" height="105" alt="Great Deku Tree (Ocarina of Time)"><br><strong>Great Deku Tree (Ocarina of Time)</strong><br><sub>Guardian of Kokiri Forest. Before dying, he entrusts Link with a Spiritual Stone and sends him to find Zelda.</sub> | <img src="../../assets/characters/vaati-minish.png" height="105" alt="Vaati (The Minish Cap)"><br><strong>Vaati (The Minish Cap)</strong><br><sub>Ezlo’s former student uses the wishing cap to turn Zelda to stone and hunt for the Light Force.</sub> |   |
 
 ## Player-Captured Scenes
 

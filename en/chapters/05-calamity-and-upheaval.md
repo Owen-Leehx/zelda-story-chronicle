@@ -8,9 +8,9 @@
 
 ![Ancient Hyrule in the castle mural](../../assets/scenes/ancient-crown.webp)
 
-In the ancient memories of Tears of the Kingdom, Rauru of the Zonai and Sonia of the Hylians found Hyrule. Rauru wields light and Sonia controls time. The Zonai secret stones amplify powers their bearers already possess. Rauru's sister Mineru studies the stones and also develops the constructs that survive into Link's era.
+In the ancient memories of Tears of the Kingdom, Rauru of the Zonai and Sonia of the Hylians found Hyrule. Rauru wields light and Sonia restores things to an earlier moment. The Zonai secret stones magnify the powers their bearers already possess. Rauru's sister Mineru applies the old technology to constructs.
 
-Ganondorf leads the Gerudo to the southwest. He sends monsters against the fledgling kingdom, then watches Rauru repel the attack with help from Sonia and Zelda, who has arrived from the future. Now aware of what a secret stone can do, he appears at court to pledge loyalty while looking for a chance to steal one.
+Ganondorf, leader of the Gerudo, sends monsters to test the kingdom. Rauru repels them with light, aided by Sonia and Zelda, who has reached their age. Ganondorf sees what a secret stone can do. He comes to court to pay homage, already considering how to seize that power.
 
 ### 02 · In the distant past, Rauru seals the Demon King
 
@@ -34,29 +34,37 @@ The victory is remembered in a tapestry, and the machines have long since gone u
 
 ![A century earlier, the castle falls](../../assets/scenes/castle-falls.webp)
 
-Each of four peoples sends a Champion. Mipha, a Zora princess who can heal, has an added reason to worry with her old friend Link going into battle. Daruk can shield his fellow Gorons, Revali sees piloting the airborne Beast as a chance to prove himself, and Urbosa, who was close to Zelda's mother, sees how much pressure the princess is under.
+Four peoples each send a Champion to pilot a Divine Beast. Mipha knows Link well and can heal his injuries. Daruk can put himself between danger and his companions, Revali trusts his skill in the sky, and Urbosa supports Zelda as the princess strains to meet her father's demands.
 
-Zelda prays at sacred springs without awakening her power. After she comes down from the mountain, the Calamity rises under the castle and seizes the Guardians and Divine Beasts. The Champions are killed, and King Rhoam dies as the castle falls. Link gets Zelda into the countryside before his wounds bring him down. Her power awakens as she stands between him and a Guardian. She has survivors take him to the Shrine of Resurrection, then returns to the castle to contain Ganon.
+Zelda's prayers at the springs fail to bring out her power. By the time she comes down from Mount Lanayru, the Calamity has seized the machines from within the castle. The Champions die inside their Beasts and King Rhoam is killed. Link escorts Zelda across the countryside until he falls at the fort. Standing between him and a Guardian, Zelda finally awakens her power. She sends Link into the care of his rescuers and returns to the castle to hold Ganon back.
 
 ### 05 · Breath of the Wild · Link wakes in the shrine
 
 ![Breath of the Wild · Link wakes in the shrine](../../assets/scenes/awakening.webp)
 
-A hundred years later, a woman's voice wakes Link. He picks up the Sheikah Slate and leaves the Shrine of Resurrection. An old man on the Great Plateau points him toward several shrines. After Link completes their trials, the old man reveals himself as the spirit of King Rhoam. He gives Link a paraglider and sends him to people of the Sheikah who know what happened a century earlier.
+A hundred years later, a woman's voice wakes Link in the Shrine of Resurrection. From the cave mouth he sees the Great Plateau and, far away, the Calamity still wrapped around the castle. An old man teaches him to enter the shrines with the Sheikah Slate. Once Link completes their four trials, he receives a paraglider in the ruined Temple of Time.
 
-After passing through Kakariko and Hateno, Link uses photographs to find places tied to his memories. He goes on to Zora's Domain, Goron City, Rito Village, and Gerudo Town. The people there are contending with a flood, a volcano, threats from the sky and desert, and the four rampaging Divine Beasts. Link reaches the Beasts with local help and defeats the Calamity's creations that killed the Champions. Their spirits regain control of the machines and prepare to aid him against the castle.
+The man is the spirit of King Rhoam, who died in the Calamity. He tells Link where Zelda is waiting and sends him first to the Sheikah survivors at Kakariko Village. Beyond the plateau there is no single required order. The places in the old photographs and the disasters still besetting the peoples of Hyrule each carry part of the truth.
 
-### 06 · The century-long siege of the castle ends
+### 06 · The Divine Beasts still move, and the Champions still wait
 
-![The century-long siege of the castle ends](../../assets/official/breath-of-the-wild.webp)
+![The Divine Beasts still move, and the Champions still wait](../../assets/scenes/vah-ruta.png)
 
-The Master Sword Zelda left in the forest still stands in its pedestal. Link needs enough strength to draw it. Each Divine Beast he has freed can fire on the Calamity from across Hyrule. He can also enter the castle sooner, in which case the enemies left inside the Beasts await him there.
+In Zora's Domain, Sidon helps Link reach the Divine Beast that has been pouring rain into the reservoir. Inside, Link takes back its controls and defeats the Blight that killed Mipha. She moves the Beast out of the water and entrusts Link with her healing power.
 
-Defeated in the castle, the Calamity takes a monstrous form on the plain outside. Zelda gives Link the Bow of Light. Riding around the beast, he targets its weak points and creates the opening for her to seal it. A century of resistance ends. If Link has recovered his memories, the ending also shows the two planning a visit to Zora's Domain to investigate a Divine Beast that has stopped working.
+Another Beast threatens the mountain routes near Goron City. The airborne one keeps the Rito from flying freely, while lightning cuts off the Gerudo Desert. As Link helps each people reclaim its Beast, the fallen Champions can finally turn their weapons on Hyrule Castle.
+
+### 07 · The century-long siege of the castle ends
+
+![The century-long siege of the castle ends](../../assets/scenes/botw-zelda-freed.png)
+
+The Master Sword is still where Zelda left it in the forest. Link can recover the sword and his memories and free the Beasts, or enter the castle with less preparation. The freed Beasts fire on the Calamity. The foes left inside any uncleared Beasts await him at the castle.
+
+After its defeat inside, the Calamity takes the shape of a great beast on the plain. Zelda sends the Bow of Light. Link rides around the creature, firing at its exposed weak points until the princess can seal it. The kingdom does not recover that night. Failing machines and towns still in ruins are the beginning of the next journey.
 
 ## Tears of the Kingdom
 
-### 07 · Tears of the Kingdom · Awakening beneath the castle
+### 08 · Tears of the Kingdom · Awakening beneath the castle
 
 ![Tears of the Kingdom · Awakening beneath the castle](../../assets/scenes/totk-below-castle.webp)
 
@@ -64,7 +72,7 @@ After the Calamity, Zelda and Link go beneath Hyrule Castle to investigate the g
 
 The prisoner is Ganondorf. His gloom injures Link's right arm and shatters the Master Sword. The castle rises, and Zelda falls into the chasm opening below. Link cannot catch her. The hand that held the seal catches him instead. Zelda disappears as she falls, and Link next wakes on an island in the sky.
 
-### 08 · In the past, Zelda witnesses the Imprisoning War
+### 09 · In the past, Zelda witnesses the Imprisoning War
 
 ![In the past, Zelda witnesses the Imprisoning War](../../assets/scenes/totk-ancient-zelda.webp)
 
@@ -72,15 +80,55 @@ In the past, Rauru and Sonia find Zelda unconscious. Her stone has brought out h
 
 A broken blade reaches her from the future. Mineru has told Zelda that swallowing a stone can turn a person into a dragon, at the possible cost of losing the self they had as a human. Zelda makes that choice anyway. She keeps the Master Sword with her as the Light Dragon, allowing it to draw on her power until Link can find it.
 
-### 09 · In the present, Link descends from the sky
+### 10 · In the present, Link descends from the sky
 
 ![In the present, Link descends from the sky](../../assets/scenes/totk-modern-link.jpg)
 
-Back in the present, Link uses Rauru's arm to pass the island shrines and learn how to assemble objects and change their motion. On the surface he meets Purah at Lookout Landing and investigates four regional crises. Tulin takes him into the blizzard above Rito Village. With his mask removed, Yunobo goes with him into Death Mountain. Sidon helps him trace the sludge fouling the Zora's water, and Riju stands with him against the monsters attacking her town under a shroud of sand.
+Back in the present, Link wakes in a chamber on the Great Sky Island. Rauru's arm has replaced his injured one, and the constructs on the island point him toward the Temple of Time. In its shrines he learns to assemble objects and change their motion. From there he leaps back to the surface.
 
-After each monster falls, an ally touches a secret stone, hears an ancestor's promise, and becomes a sage of this era. Link also searches for the Dragon's Tears and investigates Zonai ruins in the sky and Depths. A figure resembling Zelda appears across Hyrule, until an impostor reveals itself at the castle. In the Depths, Link helps Mineru inhabit a construct so she can fight as the fifth sage.
+Purah investigates the lifted castle from Lookout Landing while rescue parties return from across the kingdom. Reports describe a blizzard, an appetite for strange rocks, polluted water, and a shroud of sand. Link heads out to find the causes. The four regions can be visited in any order; here the trail starts with the northern storm.
 
-### 10 · One sword brings the two eras together
+### 11 · Wind Temple: Tulin flies through the storm
+
+![Wind Temple: Tulin flies through the storm](../../assets/scenes/totk-wind-temple.png)
+
+A blizzard cuts Rito Village off from its regular flights and food supplies. Tulin, eager to scout on his own, meets Link on the mountainside. A gust from the young Rito can send a glider across gaps between sky islands. They climb around the storm and discover a ship from village legend at the cloud's summit.
+
+A monster is sealed beneath the deck, driving the blizzard. Tulin helps open the hatch. Once the creature's icy armor gives way and the sky clears, a secret stone appears. The ancient Sage of Wind tells Tulin that the Rito promised Zelda they would stand with the hero in this age.
+
+### 12 · Fire Temple: Yunobo traces the rock roast
+
+![Fire Temple: Yunobo traces the rock roast](../../assets/scenes/totk-fire-temple.png)
+
+The adults in Goron City are obsessed with marbled rock roast. After putting on a strange mask, Yunobo has become aggressive himself. Link breaks it, freeing him and uncovering a memory of someone who looked like Zelda. They follow the trail to Death Mountain and descend through its crater.
+
+Minecart rails reach a Fire Temple buried in lava. Yunobo charges into the rubble while Link rides around broken tracks. Once they defeat the rock creature responsible, Goron City can recover. Yunobo takes the secret stone and promises to stand beside Link against the Demon King.
+
+### 13 · Water Temple: Sidon restores the Zora's water
+
+![Water Temple: Sidon restores the Zora's water](../../assets/scenes/totk-water-temple.png)
+
+Sludge falls from the sky into the Zora's water. Even the royal family's ability to purify it is stretched thin. Sidon guards the reservoir while Link follows an old clue that raises a column of water into the sky. They follow the water up to floating islands and trace the blockage to the Water Temple.
+
+The monster emerges as they reopen the temple's faucets. Sidon shields Link with water and uses it to wash away the monster's defenses. Clear water returns to the domain, and Sidon receives the stone of the Sage of Water.
+
+### 14 · Lightning Temple: Riju defends her town in the sand
+
+![Lightning Temple: Riju defends her town in the sand](../../assets/scenes/totk-lightning-temple.png)
+
+A shroud cuts Gerudo Town off from the desert, and monsters force the residents underground. Their chief Riju is learning to command lightning. She can spread its reach, and Link can mark where it strikes with an arrow. They first fight beside the town's defenders, then follow the signs that raise the Lightning Temple from the sand.
+
+Reflected light and Riju's lightning open the way through successive chambers. After the queen of the creatures is defeated, the shroud disperses and the residents return to the streets. Riju accepts the stone of the Sage of Lightning and lends her power to Link for the coming battle.
+
+### 15 · Construct Factory: the fifth sage finds a body
+
+![Construct Factory: the fifth sage finds a body](../../assets/scenes/totk-construct-factory.png)
+
+Once the regional crises are over, Link follows the apparent Zelda to the castle. She is a phantom sent by Ganondorf. The four sages come to his aid, yet the promise from the ancient war remains incomplete: one sage is still missing.
+
+In the sky ruins beyond the thunder, Link finds a mask that guides him underground. At the Construct Factory, he retrieves parts from its depots and assembles a body for Mineru. The ancient sage at last has a form with which to join him in battle.
+
+### 16 · One sword brings the two eras together
 
 ![One sword brings the two eras together](../../assets/scenes/totk-sword-returns.webp)
 
@@ -88,7 +136,7 @@ The Dragon's Tears show Link what happened between Zelda's fall and her disappea
 
 Link lands on the Light Dragon, holds on as she struggles in the sky, and draws the sword. The blade has been made whole. He returns with it to Hyrule while Zelda remains a dragon. Their paths have met through the sword, but they still have to survive the final battle before they can meet again as themselves.
 
-### 11 · The Light Dragon faces the Demon Dragon
+### 17 · The Light Dragon faces the Demon Dragon
 
 ![The Light Dragon faces the Demon Dragon](../../assets/scenes/totk-dragons.webp)
 
@@ -96,13 +144,13 @@ Link descends through the chasm under Hyrule Castle and meets the Demon King's a
 
 Link is swept into the sky, where the Light Dragon catches him. The dragons grapple above the castle. Link jumps from the Light Dragon's back and breaks the gloom-covered weak points along the other dragon's body. He drives the Master Sword Zelda brought through the ages into the stone on its head, ending the war Rauru could only hold at bay.
 
-### 12 · Together in the same era again
+### 18 · Together in the same era again
 
-![Together in the same era again](../../assets/scenes/totk-dawn.webp)
+![Together in the same era again](../../assets/scenes/totk-diving-to-zelda.png)
 
-After the Demon Dragon disappears, Rauru and Sonia appear again. Link reaches out to the Light Dragon. With their help, Zelda returns to human form, and Link regains his own arm. As they fall from the sky, he catches the hand he missed beneath the castle and brings them both safely into the water.
+After the Demon Dragon disappears, Rauru and Sonia reach out to help Link once more. Zelda becomes human again, and Link regains his own arm. They fall from the sky as they did at the start of the journey, but this time he catches her hand and brings them both into the water.
 
-In the extended ending, the group returns to the Temple of Time on the sky island. With the work she began in the past complete, Mineru says goodbye to Zelda and the sages. The sages renew their promise to protect Hyrule, and Zelda asks the others to help her preserve the peace. Link and their companions stand with her as she says goodbye to the age of the founders.
+In the extended ending, the group returns to the Temple of Time on the sky island. Mineru says goodbye, and the remaining sages renew their vow to protect Hyrule. They are now keeping watch over the lands they helped save and the future Zelda spent so long protecting.
 
 ## Where the spin-offs fit
 
@@ -123,6 +171,7 @@ The Imprisoning War above is the one in the memories of Tears of the Kingdom. Th
 | <img src="../../assets/characters/demon-dragon.webp" height="105" alt="Demon Dragon"><br><strong>Demon Dragon</strong><br><sub>Ganondorf&#x27;s final form after swallowing his secret stone in the last battle.</sub> | <img src="../../assets/characters/terrako.webp" height="105" alt="Terrako"><br><strong>Terrako</strong><br><sub>The small Guardian whose journey into the past changes the outcome of the war in Age of Calamity.</sub> | <img src="../../assets/characters/purah.webp" height="105" alt="Purah"><br><strong>Purah</strong><br><sub>The Sheikah researcher leading investigations at Lookout Landing. She sends Link to investigate the four regional crises.</sub> |
 | <img src="../../assets/characters/tulin.webp" height="105" alt="Tulin"><br><strong>Tulin</strong><br><sub>A young Rito who can command gusts of wind. He becomes the Sage of Wind after ending the blizzard with Link.</sub> | <img src="../../assets/characters/yunobo.webp" height="105" alt="Yunobo"><br><strong>Yunobo</strong><br><sub>A descendant of Daruk who helps Link trace the crisis in Goron City after his mask is removed. He becomes the Sage of Fire.</sub> | <img src="../../assets/characters/sidon.webp" height="105" alt="Sidon"><br><strong>Sidon</strong><br><sub>Mipha’s younger brother and a protector of the Zora. He clears the pollution from their water with Link and becomes the Sage of Water.</sub> |
 | <img src="../../assets/characters/riju.webp" height="105" alt="Riju"><br><strong>Riju</strong><br><sub>The young chief of the Gerudo. She defends her town with Link using lightning and takes up the role of Sage of Lightning.</sub> | <img src="../../assets/characters/link-totk.jpg" height="105" alt="Link (Tears of the Kingdom)"><br><strong>Link (Tears of the Kingdom)</strong><br><sub>Wakes on a sky island and uses Rauru’s arm to search Hyrule for Zelda.</sub> | <img src="../../assets/characters/zelda-totk.png" height="105" alt="Zelda (Tears of the Kingdom)"><br><strong>Zelda (Tears of the Kingdom)</strong><br><sub>Investigates the gloom beneath the castle with Link. A secret stone takes her back to Hyrule’s founding.</sub> |
+| <img src="../../assets/characters/link-botw.png" height="105" alt="Link (Breath of the Wild)"><br><strong>Link (Breath of the Wild)</strong><br><sub>Zelda’s knight. He wakes after a century and rediscovers his duty through the memories and Divine Beasts.</sub> | <img src="../../assets/characters/sidon-botw.png" height="105" alt="Sidon (Breath of the Wild)"><br><strong>Sidon (Breath of the Wild)</strong><br><sub>The Zora prince and Mipha’s younger brother helps Link reach the rampaging Divine Beast and save the domain.</sub> |   |
 
 ## Images and References
 

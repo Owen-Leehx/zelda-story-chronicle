@@ -142,16 +142,22 @@ function profileButton(card, t, className, ...label) {
   return button;
 }
 
-function characterMentions(chapter, lang, t) {
-  const names = new Map();
+function characterMentions(chapter, entry, lang, t) {
+  const participants = new Set(entry.participants);
+  const candidates = new Map();
   for (const card of chapter.cast) {
     const base = card.name.replace(/\s*[（(].*$/u, '');
     for (const alias of base.split(/\s*[／/、]\s*/u)) {
       const key = alias.toLowerCase();
       if (!key) continue;
-      names.set(key, names.has(key) ? null : card);
+      candidates.set(key, [...(candidates.get(key) ?? []), card]);
     }
   }
+  const names = new Map([...candidates].map(([name, cards]) => {
+    if (cards.length === 1) return [name, cards[0]];
+    const inScene = cards.filter((card) => participants.has(card.image));
+    return [name, inScene.length === 1 ? inScene[0] : null];
+  }));
   const alternatives = [...names]
     .filter(([, card]) => card)
     .map(([name]) => name)
@@ -229,7 +235,7 @@ function sceneCast(entry, lang, t) {
 function chapterPage(view, turn) {
   const { chapter, panel, lang, t } = view;
   const entry = chapter.panels[panel - 1];
-  const mentions = characterMentions(chapter, lang, t);
+  const mentions = characterMentions(chapter, entry, lang, t);
   const previous = pageDestination(view, -1);
   const next = pageDestination(view, 1);
   const sceneImage = image(entry.image.src, entry.image.alt, true);
@@ -237,7 +243,7 @@ function chapterPage(view, turn) {
   const artwork = element('div', { class: 'scene-artwork', tabindex: '-1' }, sceneImage);
   supportSwipe(artwork, view);
   const caption = element('figcaption', { id: 'narration' },
-    sceneCast(entry, lang, t),
+    entry.castImages.length ? sceneCast(entry, lang, t) : null,
     element('div', { class: 'narration' },
       element('p', { class: 'scene-section' }, entry.section),
       element('h2', { id: 'scene-title', tabindex: '-1' }, ...mentions(entry.title)),

@@ -95,16 +95,28 @@ def parse_chapter(source):
 def add_scene_cast(chapters, assignment):
     by_key = {Path(card['image']).stem: card['image']
               for chapter in chapters for card in chapter['cast']}
-    if set(assignment) != {chapter['id'] for chapter in chapters}:
+    aliases = assignment['aliases']
+    selections_by_chapter = assignment['chapters']
+    if set(selections_by_chapter) != {chapter['id'] for chapter in chapters}:
         raise ValueError('Scene cast must cover every chapter')
+    if any(key not in by_key or identity not in by_key or identity in aliases
+           for key, identity in aliases.items()):
+        raise ValueError('Scene cast aliases must point directly to a known profile')
+    introduced = set()
     for chapter in chapters:
-        selections = assignment[chapter['id']]
+        selections = selections_by_chapter[chapter['id']]
         if len(chapter['panels']) != len(selections):
             raise ValueError(f"{chapter['id']}: scene cast does not match the number of panels")
         for panel, selection in zip(chapter['panels'], selections):
-            if not selection or len(selection) != len(set(selection)) or any(key not in by_key for key in selection):
+            if len(selection) != len(set(selection)) or any(key not in by_key for key in selection):
                 raise ValueError(f"{chapter['id']} panel {panel['number']}: invalid scene cast")
-            panel['castImages'] = [by_key[key] for key in selection]
+            panel['participants'] = [by_key[key] for key in selection]
+            panel['castImages'] = []
+            for key in selection:
+                identity = aliases.get(key, key)
+                if identity not in introduced:
+                    panel['castImages'].append(by_key[key])
+                    introduced.add(identity)
 
 
 def main():

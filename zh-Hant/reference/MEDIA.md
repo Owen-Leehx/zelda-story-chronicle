@@ -124,40 +124,53 @@
 | 加儂多夫（黃昏公主） | [ganondorf-twilight.png](../../assets/characters/ganondorf-twilight.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TPHD_Ganondorf_Throne_Room_3.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/6/6b/TPHD_Ganondorf_Throne_Room_3.png) |
 | 林克（王國之淚） | [link-totk.jpg](../../assets/characters/link-totk.jpg) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Link_Confused_Promotional_Screenshot.jpg) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/6/64/TotK_Link_Confused_Promotional_Screenshot.jpg) |
 | 薩爾達（王國之淚） | [zelda-totk.png](../../assets/characters/zelda-totk.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Zelda_Introduction.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/b/b8/TotK_Zelda_Introduction.png) |
+| 瓦蒂（縮小帽） | [vaati-minish.png](../../assets/characters/vaati-minish.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TMC_Vaati_Sprite.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/b/ba/TMC_Vaati_Sprite.png) |
+| 安茹與卡菲 | [anju-kafei.png](../../assets/scenes/anju-kafei.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:MM3D_Anju_Hugging_Kafei.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/5/5b/MM3D_Anju_Hugging_Kafei.png) |
+| 林克（曠野之息） | [link-botw.png](../../assets/characters/link-botw.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:BotW_Link_Armorless_Model.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/4/46/BotW_Link_Armorless_Model.png) |
+| 希多（曠野之息） | [sidon-botw.png](../../assets/characters/sidon-botw.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:BotW_Sidon_Introduction.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/3/3a/BotW_Sidon_Introduction.png) |
 
 ## 分鏡圖
 
 | 場景 | 圖片 | 出處 |
 | --- | --- | --- |
 | 三位女神留下遺物 | [ocarina-triforce.webp](../../assets/official/ocarina-triforce.webp) | [任天堂](https://www.nintendo.com/hk/character/zelda/chronicle/index.html) · [原圖](https://www.nintendo.com/hk/character/zelda/assets_2/img/chronicle/timeline1-1/ocarina_img_02.webp) |
-| 天地隔絕的傳說 | [skyward-legend.webp](../../assets/scenes/skyward-legend.webp) | [任天堂](https://www.nintendo.com/hk/character/zelda/chronicle/index.html) · [原圖](https://www.nintendo.com/hk/character/zelda/assets_2/img/chronicle/timeline1-1/skyward_img_01.webp) |
-| 從天空洛夫特到地表 <sub>《禦天之劍 HD》</sub> | [skyloft-fall.webp](../../assets/scenes/skyloft-fall.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:SSHD_Skyloft.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/f/f8/SSHD_Skyloft.png) |
+| 天空洛夫特的飛行儀式 <sub>《禦天之劍 HD》</sub> | [wing-ceremony.png](../../assets/scenes/wing-ceremony.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:SSHD_Wing_Ceremony.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/9/91/SSHD_Wing_Ceremony.png) |
+| 從天空洛夫特到地表 <sub>《禦天之劍 HD》</sub> | [goddess-sword.jpg](../../assets/scenes/goddess-sword.jpg) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:SSHD_Goddess_Sword_inside_of_the_Statue_of_the_Goddess.jpg) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/f/f8/SSHD_Goddess_Sword_inside_of_the_Statue_of_the_Goddess.jpg) |
 | 大師之劍 | [skyward-forge.webp](../../assets/scenes/skyward-forge.webp) | [任天堂](https://www.nintendo.com/hk/character/zelda/chronicle/index.html) · [原圖](https://www.nintendo.com/hk/character/zelda/assets_2/img/chronicle/timeline1-1/skyward_img_03.webp) |
 | 祭典上的斷劍 | [minish-festival.webp](../../assets/scenes/minish-festival.webp) | [任天堂](https://www.nintendo.com/hk/character/zelda/chronicle/index.html) · [原圖](https://www.nintendo.com/hk/character/zelda/assets_2/img/chronicle/timeline1-1/minish_img_02.webp) |
 | 拔劍的四位勇者 | [four-swords.webp](../../assets/official/four-swords.webp) | [參見官網畫面索引](#任天堂官網) |
 | 從森林來到海拉魯城堡 <sub>《時之笛 3D》</sub> | [forest-to-castle.jpg](../../assets/scenes/forest-to-castle.jpg) | [任天堂](https://www.nintendo.com/hk/zelda/story/) · [原圖](https://www.nintendo.com/hk/zelda/story/img_index/story01_image01.jpg) |
 | 時之門開啓 | [door-of-time.webp](../../assets/scenes/door-of-time.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:OoT_Door_of_Time.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/2/24/OoT_Door_of_Time.png) |
+| 七年後，賢者從神殿歸來 <sub>《時之笛 3D》</sub> | [chamber-of-sages.png](../../assets/scenes/chamber-of-sages.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:OoT3D_Chamber_of_Sages.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/2/20/OoT3D_Chamber_of_Sages.png) |
 | 分岔之前的最後一眼 | [timeline-fork.jpg](../../assets/scenes/timeline-fork.jpg) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:OOT_Ending.jpg) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/a/ac/OOT_Ending.jpg) |
 | 敗北之後，賢者合力封印 | [seal-in-darkness.webp](../../assets/scenes/seal-in-darkness.webp) | [任天堂](https://www.nintendo.com/hk/character/zelda/chronicle/index.html) · [原圖](https://www.nintendo.com/hk/character/zelda/assets_2/img/chronicle/timeline1-2/img_01.webp) |
+| 雨夜以後，公主被送到聖域 | [alttp-sanctuary.png](../../assets/scenes/alttp-sanctuary.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:ALttP_Sanctuary.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/d/de/ALttP_Sanctuary.png) |
 | 黑暗世界的金字塔 | [link-to-the-past.webp](../../assets/official/link-to-the-past.webp) | [參見官網畫面索引](#任天堂官網) |
 | 風暴過後，可湖霖島 | [links-awakening.webp](../../assets/official/links-awakening.webp) | [參見官網畫面索引](#任天堂官網) |
+| 巨蛋前，林克奏完了最後一曲 <sub>《織夢島》Switch 版</sub> | [wind-fish-egg.png](../../assets/scenes/wind-fish-egg.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:LANS_Wind_Fish%27s_Egg.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/d/db/LANS_Wind_Fish%27s_Egg.png) |
 | 霍洛德拉姆，四季失序 | [oracle-seasons.png](../../assets/scenes/oracle-seasons.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:Onox_IG.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/e/e3/Onox_IG.png) |
 | 拉布倫納，過去被改寫 | [oracle-ages.png](../../assets/scenes/oracle-ages.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:Veran_IG.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/5/57/Veran_IG.png) |
+| 兩部神諭在同一座祭壇匯合 | [oracle-rite.png](../../assets/scenes/oracle-rite.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:OoS_Room_of_Rites.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/3/34/OoS_Room_of_Rites.png) |
 | 牆後是洛拉爾 | [lorule-palace.webp](../../assets/scenes/lorule-palace.webp) | [任天堂](https://www.nintendo.com/hk/character/zelda/chronicle/index.html) · [原圖](https://www.nintendo.com/hk/character/zelda/assets_2/img/chronicle/timeline1-2/albw_img_01.webp) |
 | 三位勇者解開詛咒 | [triforce-heroes.webp](../../assets/official/triforce-heroes.webp) | [參見官網畫面索引](#任天堂官網) |
 | 接過任務的是薩爾達 | [zelda-rifts.webp](../../assets/scenes/zelda-rifts.webp) | [任天堂](https://www.nintendo.com/hk/switch/bdgea/) · [原圖](https://www.nintendo.com/hk/switch/bdgea/assets/img/top/onparade_pic_14.webp) |
+| 裂縫深處，兩人終於並肩 | [nulls-body.png](../../assets/scenes/nulls-body.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:EoW_Null%27s_Body.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/c/c5/EoW_Null%27s_Body.png) |
 | 死亡之山的加儂 | [zelda-nes.webp](../../assets/official/zelda-nes.webp) | [參見官網畫面索引](#任天堂官網) |
 | 另一位公主仍在長眠 | [zelda-ii.webp](../../assets/official/zelda-ii.webp) | [參見官網畫面索引](#任天堂官網) |
 | 骷髏小子奪走笛子 | [majoras-mask.webp](../../assets/official/majoras-mask.webp) | [參見官網畫面索引](#任天堂官網) |
+| 月亮落下前，安茹等到了卡菲 <sub>《魔吉拉的面具 3D》</sub> | [anju-kafei.png](../../assets/scenes/anju-kafei.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:MM3D_Anju_Hugging_Kafei.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/5/5b/MM3D_Anju_Hugging_Kafei.png) |
 | 塔爾米納只剩三天 | [termina-moon.jpg](../../assets/scenes/termina-moon.jpg) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:Moon_crashing.jpg) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/0/06/Moon_crashing.jpg) |
 | 影之鏡前的流放 | [twilight-exile.webp](../../assets/scenes/twilight-exile.webp) | [任天堂](https://www.nintendo.com/hk/character/zelda/chronicle/index.html) · [原圖](https://www.nintendo.com/hk/character/zelda/assets_2/img/chronicle/timeline1-5/img_02.webp) |
 | 黃昏越過兩界 | [twilight-zant.webp](../../assets/official/twilight-zant.webp) | [參見官網畫面索引](#任天堂官網) |
+| 兩界的戰爭在海拉魯平原結束 | [twilight-duel.jpg](../../assets/scenes/twilight-duel.jpg) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:Ganondorf_Horse_Charging_TP.jpg) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/6/68/Ganondorf_Horse_Charging_TP.jpg) |
 | 米德娜打碎影之鏡 | [twilight-home.jpg](../../assets/scenes/twilight-home.jpg) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:The_Mirror_destroyed.jpg) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/7/7b/The_Mirror_destroyed.jpg) |
 | 四支劍再次封印魔獸 | [four-swords-seal.webp](../../assets/scenes/four-swords-seal.webp) | [任天堂](https://www.nintendo.com/hk/character/zelda/chronicle/index.html) · [原圖](https://www.nintendo.com/hk/character/zelda/assets_2/img/chronicle/timeline1-5/fourswordsplus_img_03.webp) |
 | 舊海拉魯沉入大海 | [hyrule-flood.webp](../../assets/scenes/hyrule-flood.webp) | [任天堂](https://www.nintendo.com/hk/character/zelda/chronicle/index.html) · [原圖](https://www.nintendo.com/hk/character/zelda/assets_2/img/chronicle/timeline1-6/img_02.webp) |
 | 大海上，林克追尋巨鳥 <sub>《風之杖 HD》</sub> | [great-sea-rescue.jpg](../../assets/scenes/great-sea-rescue.jpg) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TWWHD_Web_4.jpg) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/d/d0/TWWHD_Web_4.jpg) |
+| 海底的城堡，泰特拉認出自己的名字 | [tetra-heritage.png](../../assets/scenes/tetra-heritage.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TWW_Daphnes_Nohanesen_Hyrule_and_Tetra.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/b/b6/TWW_Daphnes_Nohanesen_Hyrule_and_Tetra.png) |
 | 國王先一步觸碰三角神力 | [king-last-wish.jpg](../../assets/scenes/king-last-wish.jpg) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TriforceandDaphnes.jpg) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/7/7a/TriforceandDaphnes.jpg) |
 | 幽靈船帶走泰特拉 | [phantom-hourglass.webp](../../assets/official/phantom-hourglass.webp) | [參見官網畫面索引](#任天堂官網) |
+| 海王神殿只借給林克一點時間 | [ocean-king-temple.png](../../assets/scenes/ocean-king-temple.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:PH_Phantom_Hourglass_Obtained.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/7/7c/PH_Phantom_Hourglass_Obtained.png) |
 | 沙漏盡頭的交鋒 | [phantom-bellum.png](../../assets/scenes/phantom-bellum.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:Bellum_final.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/a/a6/Bellum_final.png) |
 | 新海拉魯的鐵軌 | [new-hyrule-rail.webp](../../assets/scenes/new-hyrule-rail.webp) | [任天堂](https://www.nintendo.com/hk/character/zelda/chronicle/index.html) · [原圖](https://www.nintendo.com/hk/character/zelda/assets_2/img/chronicle/timeline1-6/img_04.webp) |
 | 失去身體的公主仍在戰鬥 | [spirit-king.webp](../../assets/scenes/spirit-king.webp) | [任天堂](https://www.nintendo.com/hk/character/zelda/chronicle/index.html) · [原圖](https://www.nintendo.com/hk/character/zelda/assets_2/img/chronicle/timeline1-6/spirit_img_02.webp) |
@@ -166,12 +179,18 @@
 | 災厄曾被希卡技術壓制 | [ancient-calamity.webp](../../assets/scenes/ancient-calamity.webp) | [任天堂](https://www.nintendo.com/hk/character/zelda/chronicle/index.html) · [原圖](https://www.nintendo.com/hk/character/zelda/assets_2/img/chronicle/timeline1-3/img_05.webp) |
 | 百年前，城堡淪陷 | [castle-falls.webp](../../assets/scenes/castle-falls.webp) | [任天堂](https://www.nintendo.com/hk/character/zelda/chronicle/index.html) · [原圖](https://www.nintendo.com/hk/character/zelda/assets_2/img/chronicle/timeline1-3/img_06.webp) |
 | 《曠野之息》，林克在神廟醒來 | [awakening.webp](../../assets/scenes/awakening.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:BotW_Restoration_Room.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/9/98/BotW_Restoration_Room.png) |
-| 城堡裡的百年封印終結 | [breath-of-the-wild.webp](../../assets/official/breath-of-the-wild.webp) | [參見官網畫面索引](#任天堂官網) |
+| 神獸仍在運作，英傑仍在等候 | [vah-ruta.png](../../assets/scenes/vah-ruta.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:BotW_Divine_Beast_Vah_Ruta.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/9/90/BotW_Divine_Beast_Vah_Ruta.png) |
+| 城堡裡的百年封印終結 | [botw-zelda-freed.png](../../assets/scenes/botw-zelda-freed.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:BotW_Zelda_Freed.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/6/65/BotW_Zelda_Freed.png) |
 | 《王國之淚》，城堡地下的蘇醒 | [totk-below-castle.webp](../../assets/scenes/totk-below-castle.webp) | [任天堂](https://www.nintendo.com/hk/character/zelda/chronicle/index.html) · [原圖](https://www.nintendo.com/hk/character/zelda/assets_2/img/chronicle/timeline1-3/totk_img_01.webp) |
 | 古代這一側，薩爾達親歷封印戰爭 | [totk-ancient-zelda.webp](../../assets/scenes/totk-ancient-zelda.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Imprisoning_War.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/1/18/TotK_Imprisoning_War.png) |
 | 現代這一側，林克從空島下界 | [totk-modern-link.jpg](../../assets/scenes/totk-modern-link.jpg) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Great_Sky_Island_Promotional_Screenshot.jpg) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/9/90/TotK_Great_Sky_Island_Promotional_Screenshot.jpg) |
+| 風之神殿，丘栗穿過暴雪 | [totk-wind-temple.png](../../assets/scenes/totk-wind-temple.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Wind_Temple_Introduction.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/9/92/TotK_Wind_Temple_Introduction.png) |
+| 火之神殿，阿沅找出岩石的來處 | [totk-fire-temple.png](../../assets/scenes/totk-fire-temple.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Fire_Temple.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/2/22/TotK_Fire_Temple.png) |
+| 水之神殿，希多讓水源重新流動 | [totk-water-temple.png](../../assets/scenes/totk-water-temple.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Water_Temple.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/8/86/TotK_Water_Temple.png) |
+| 雷之神殿，露珠守住沙中的小鎮 | [totk-lightning-temple.png](../../assets/scenes/totk-lightning-temple.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Lightning_Temple.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/8/84/TotK_Lightning_Temple.png) |
+| 構造工坊，第五位賢者找到身體 | [totk-construct-factory.png](../../assets/scenes/totk-construct-factory.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Construct_Factory.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/e/e9/TotK_Construct_Factory.png) |
 | 同一把劍，兩個時代在此匯合 | [totk-sword-returns.webp](../../assets/scenes/totk-sword-returns.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Master_Sword_Light_Dragon.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/6/66/TotK_Master_Sword_Light_Dragon.png) |
 | 白龍迎向黑龍 | [totk-dragons.webp](../../assets/scenes/totk-dragons.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Light_Dragon_Facing_Demon_Dragon.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/7/74/TotK_Light_Dragon_Facing_Demon_Dragon.png) |
-| 回到同一個時代 | [totk-dawn.webp](../../assets/scenes/totk-dawn.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Restoring_Light_Dragon.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/5/59/TotK_Restoring_Light_Dragon.png) |
+| 回到同一個時代 | [totk-diving-to-zelda.png](../../assets/scenes/totk-diving-to-zelda.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Diving_to_Zelda.png) · [原圖](https://cdn.wikimg.net/en/zeldawiki/images/e/e6/TotK_Diving_to_Zelda.png) |
 
 [返回目錄](../README.md)
