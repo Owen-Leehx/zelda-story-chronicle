@@ -4,19 +4,22 @@ const library = window.zeldaChapters;
 const copy = {
   'zh-Hans': {
     name: '海拉鲁编年史', intro: '从创世、时间分岔，到海拉鲁最后一战。沿着游戏画面，重走林克与塞尔达的故事。', language: '切换语言',
-    start: '从第一章开始', chapters: '章节目录', frame: '分镜', chapter: '第 {n} 章', pages: '翻页', close: '关闭人物简介',
+    start: '从第一章开始', chapters: '章节目录', frame: '分镜', chapter: '第 {n} 章', pages: '翻页', profileClose: '关闭人物简介', details: '人物与资料', close: '关闭', caption: '旁白',
+    fullscreen: '全屏', exitFullscreen: '退出全屏', fullscreenUnavailable: '此浏览器未开启系统全屏。',
     speech: '朗读本章', stop: '停止朗读', previous: '上一页', next: '下一页',
     credits: '场景与人物图源', markdown: '阅读 Markdown', spoiler: '正文包含主线与结局剧透。', back: '返回目录',
   },
   'zh-Hant': {
     name: '海拉魯編年史', intro: '從創世、時間分岔，到海拉魯最後一戰。沿著遊戲畫面，重走林克與薩爾達的故事。', language: '切換語言',
-    start: '從第一章開始', chapters: '章節目錄', frame: '分鏡', chapter: '第 {n} 章', pages: '翻頁', close: '關閉人物簡介',
+    start: '從第一章開始', chapters: '章節目錄', frame: '分鏡', chapter: '第 {n} 章', pages: '翻頁', profileClose: '關閉人物簡介', details: '人物與資料', close: '關閉', caption: '旁白',
+    fullscreen: '全螢幕', exitFullscreen: '離開全螢幕', fullscreenUnavailable: '此瀏覽器未開啟系統全螢幕。',
     speech: '朗讀本章', stop: '停止朗讀', previous: '上一頁', next: '下一頁',
     credits: '場景與人物圖源', markdown: '閱讀 Markdown', spoiler: '正文包含主線與結局劇透。', back: '返回目錄',
   },
   en: {
     name: 'The Hyrule Chronicle', intro: 'From the birth of Hyrule to its divided timelines and final battles. Follow Link and Zelda through scenes from the games.', language: 'Change language',
-    start: 'Start reading', chapters: 'Chapters', frame: 'Panels', chapter: 'Chapter {n}', pages: 'Turn pages', close: 'Close character profile',
+    start: 'Start reading', chapters: 'Chapters', frame: 'Panels', chapter: 'Chapter {n}', pages: 'Turn pages', profileClose: 'Close character profile', details: 'Cast & sources', close: 'Close', caption: 'Narration',
+    fullscreen: 'Fullscreen', exitFullscreen: 'Exit fullscreen', fullscreenUnavailable: 'System fullscreen is unavailable in this browser.',
     speech: 'Read chapter aloud', stop: 'Stop reading', previous: 'Previous page', next: 'Next page',
     credits: 'Image credits', markdown: 'Read the Markdown', spoiler: 'Contains story and ending spoilers.', back: 'Back to chapters',
   },
@@ -35,9 +38,11 @@ const app = document.querySelector('#app');
 const footer = document.querySelector('#footer');
 const languages = document.querySelector('#languages');
 const dialog = document.querySelector('#character-dialog');
+const chapterDialog = document.querySelector('#chapter-dialog');
 const synth = window.speechSynthesis;
 let narrationRun = 0;
 let currentView;
+let showNarration = true;
 
 function element(tag, attributes = {}, ...children) {
   const node = document.createElement(tag);
@@ -108,17 +113,21 @@ function home({ lang, chapters, t }) {
   return [opener, list];
 }
 
+function closeButton(modal, label) {
+  const button = element('button', {
+    type: 'button', class: 'profile-close', 'aria-label': label, autofocus: '',
+  }, '×');
+  button.addEventListener('click', () => modal.close());
+  return button;
+}
+
 function profileButton(card, t, className, ...label) {
   const button = element('button', {
     type: 'button', class: className, 'aria-haspopup': 'dialog', 'aria-controls': dialog.id,
   }, ...label);
   button.addEventListener('click', () => {
-    const close = element('button', {
-      type: 'button', class: 'profile-close', 'aria-label': t.close, autofocus: '',
-    }, '×');
-    close.addEventListener('click', () => dialog.close());
     dialog.replaceChildren(element('div', { class: 'profile-content' },
-      close,
+      closeButton(dialog, t.profileClose),
       image(card.image, card.name, true),
       element('h2', { id: 'character-name' }, card.name),
       element('p', {}, card.text),
@@ -170,40 +179,77 @@ function pageDestination(view, step) {
   return url({ lang, chapter: neighbor.id, panel: step < 0 ? neighbor.panels.length : 1 });
 }
 
+function supportSwipe(art, view) {
+  let swipe;
+  art.addEventListener('pointerdown', (event) => {
+    if (event.pointerType !== 'touch') return;
+    if (!event.isPrimary) {
+      swipe = null;
+      return;
+    }
+    swipe = { id: event.pointerId, x: event.clientX, y: event.clientY };
+    art.setPointerCapture(event.pointerId);
+  });
+  art.addEventListener('pointercancel', () => { swipe = null; });
+  art.addEventListener('lostpointercapture', () => { swipe = null; });
+  art.addEventListener('pointerup', (event) => {
+    if (swipe?.id !== event.pointerId) return;
+    const horizontal = event.clientX - swipe.x;
+    const vertical = event.clientY - swipe.y;
+    swipe = null;
+    if (Math.abs(horizontal) < 55 || Math.abs(horizontal) < 1.4 * Math.abs(vertical)) return;
+
+    const destination = pageDestination(view, horizontal < 0 ? 1 : -1);
+    if (destination) location.hash = destination;
+  });
+}
+
 function chapterPage(view, turn) {
   const { chapter, panel, lang, t } = view;
   const entry = chapter.panels[panel - 1];
   const mentions = characterMentions(chapter, lang, t);
   const previous = pageDestination(view, -1);
   const next = pageDestination(view, 1);
-  const figure = element('figure', { class: 'panel book-leaf' },
-    image(entry.image.src, entry.image.alt, true),
-    element('figcaption', {},
-      element('div', {},
-        element('h3', { tabindex: '-1' }, ...mentions(entry.title)),
-        ...entry.paragraphs.map((paragraph) => element('p', {}, ...mentions(paragraph))),
-        entry.related.length ? element('div', { class: 'related' }, ...entry.related.map(
-          (link) => anchor(link.label, url({ lang, chapter: link.chapter })))) : null,
-      ),
+  const sceneImage = image(entry.image.src, entry.image.alt, true);
+  sceneImage.draggable = false;
+  const artwork = element('div', { class: 'scene-artwork', tabindex: '-1' }, sceneImage);
+  supportSwipe(artwork, view);
+  const caption = element('figcaption', { id: 'narration', tabindex: '0', 'aria-labelledby': 'scene-title' },
+    element('div', { class: 'narration' },
+      element('p', { class: 'scene-section' }, entry.section),
+      element('h2', { id: 'scene-title', tabindex: '-1' }, ...mentions(entry.title)),
+      ...entry.paragraphs.map((paragraph) => element('p', {}, ...mentions(paragraph))),
+      entry.related.length ? element('div', { class: 'related' }, ...entry.related.map(
+        (link) => anchor(link.label, url({ lang, chapter: link.chapter })))) : null,
     ),
   );
+  caption.hidden = !showNarration;
+  const figure = element('figure', { class: 'panel book-leaf' }, artwork, caption);
+  const captionToggle = element('button', {
+    type: 'button', class: 'button narration-toggle', 'aria-controls': caption.id, 'aria-pressed': String(showNarration),
+  }, t.caption);
+  captionToggle.addEventListener('click', () => {
+    showNarration = !showNarration;
+    caption.hidden = !showNarration;
+    captionToggle.setAttribute('aria-pressed', String(showNarration));
+  });
   const book = element('div', { class: turn ? 'book-stage turn-' + turn : 'book-stage' }, figure);
   return element('section', { class: 'single-panel', id: 'story-page', 'aria-label': t.frame },
-    element('div', { class: 'panel-meta' },
-      element('h2', {}, entry.section),
-      element('span', { class: 'frame-count' }, frameNumber(panel) + ' / ' + frameNumber(chapter.panels.length)),
-    ),
     book,
     element('nav', { class: 'paging', 'aria-label': t.pages },
       previous ? anchor('← ' + t.previous, previous, 'button') : element('button', { class: 'button', disabled: '' }, '← ' + t.previous),
+      element('div', { class: 'page-progress' },
+        element('span', { class: 'frame-count' }, frameNumber(panel) + ' / ' + frameNumber(chapter.panels.length)),
+        captionToggle,
+      ),
       next ? anchor(t.next + ' →', next, 'button') : element('button', { class: 'button', disabled: '' }, t.next + ' →'),
     ),
   );
 }
 
 function characters(chapter, t) {
-  return element('details', { class: 'cast', id: 'cast' },
-    element('summary', {}, chapter.castTitle),
+  return element('section', { class: 'cast', id: 'cast', 'aria-labelledby': 'cast-title' },
+    element('h3', { id: 'cast-title' }, chapter.castTitle),
     element('ul', { class: 'cast-grid' }, ...chapter.cast.map((card) =>
       element('li', {},
         profileButton(card, t, 'cast-card', image(card.image, ''), element('span', {}, card.name)),
@@ -267,24 +313,81 @@ function speechButton(chapter, lang, t) {
   return button;
 }
 
+function sourceLinks({ lang, chapter, t }) {
+  const folder = localeFolders[lang];
+  return [
+    anchor(t.markdown, repo + (chapter?.source ?? folder + 'README.md')),
+    anchor(t.credits, repo + folder + 'reference/MEDIA.md'),
+  ];
+}
+
+function chapterDetails(view) {
+  const { chapter, t } = view;
+  const button = element('button', {
+    type: 'button', class: 'button', 'aria-haspopup': 'dialog', 'aria-controls': chapterDialog.id,
+  }, t.details);
+  button.addEventListener('click', () => {
+    chapterDialog.replaceChildren(
+      element('header', { class: 'chapter-dialog-header' },
+        element('h2', { id: 'chapter-dialog-title' }, t.details),
+        closeButton(chapterDialog, t.close),
+      ),
+      element('div', { class: 'chapter-dialog-body' },
+        characters(chapter, t),
+        ...chapter.extras.map(appendix),
+        chapter.references.length ? element('details', { class: 'appendix' },
+          element('summary', {}, chapter.referencesTitle),
+          element('ul', {}, ...chapter.references.map((link) =>
+            element('li', {}, anchor(link.label, sourceLink(link.url))))),
+        ) : null,
+        element('div', { class: 'chapter-sources' }, ...sourceLinks(view)),
+      ),
+    );
+    chapterDialog.showModal();
+  });
+  return button;
+}
+
+function updateFullscreenButton(button, t) {
+  button.textContent = document.fullscreenElement ? t.exitFullscreen : t.fullscreen;
+  button.setAttribute('aria-pressed', String(Boolean(document.fullscreenElement)));
+}
+
+function fullscreenControl(t) {
+  if (!document.fullscreenEnabled || !document.documentElement.requestFullscreen) return null;
+  const button = element('button', { type: 'button', id: 'fullscreen-toggle', class: 'button' });
+  const status = element('span', { class: 'fullscreen-status', role: 'status' });
+  updateFullscreenButton(button, t);
+  button.addEventListener('click', async () => {
+    status.textContent = '';
+    try {
+      if (document.fullscreenElement) {
+        await document.exitFullscreen();
+      } else {
+        await document.documentElement.requestFullscreen({ navigationUI: 'hide' });
+      }
+    } catch {
+      status.textContent = t.fullscreenUnavailable;
+    }
+  });
+  return element('div', { class: 'fullscreen-control' }, button, status);
+}
+
 function read(view, turn) {
   const { lang, chapter, index, t } = view;
-  const articleHeader = element('header', { class: 'article-header' },
-    anchor('← ' + t.back, url({ lang }), 'back'),
-    element('p', { class: 'chapter-label' }, t.chapter.replace('{n}', index + 1)),
-    element('h1', { tabindex: '-1' }, chapter.title),
-    synth && typeof SpeechSynthesisUtterance === 'function' ? speechButton(chapter, lang, t) : null,
-  );
   return element('article', { class: 'reader' },
-    articleHeader,
+    element('header', { class: 'article-header' },
+      element('div', { class: 'chapter-heading' },
+        element('span', { class: 'chapter-label' }, t.chapter.replace('{n}', index + 1)),
+        element('h1', { tabindex: '-1' }, chapter.title),
+      ),
+      element('div', { class: 'reader-tools' },
+        chapterDetails(view),
+        synth && typeof SpeechSynthesisUtterance === 'function' ? speechButton(chapter, lang, t) : null,
+        fullscreenControl(t),
+      ),
+    ),
     chapterPage(view, turn),
-    characters(chapter, t),
-    ...chapter.extras.map(appendix),
-    chapter.references.length ? element('details', { class: 'appendix' },
-      element('summary', {}, chapter.referencesTitle),
-      element('ul', {}, ...chapter.references.map((link) =>
-        element('li', {}, anchor(link.label, sourceLink(link.url))))),
-    ) : null,
   );
 }
 
@@ -311,26 +414,26 @@ function render(navigate = false) {
   const { lang, chapter, t, panel } = view;
   const turn = pageTurn(currentView, view);
   if (dialog.open) dialog.close();
+  if (chapterDialog.open) chapterDialog.close();
+  document.body.classList.toggle('reading', Boolean(chapter));
 
   if (turn && currentView.chapter === chapter) {
     const page = chapterPage(view, turn);
     document.querySelector('#story-page').replaceWith(page);
-    page.querySelector('h3').focus({ preventScroll: true });
-    if (page.getBoundingClientRect().top < 0) page.scrollIntoView({ block: 'start' });
+    page.querySelector(showNarration ? '#scene-title' : '.scene-artwork').focus({ preventScroll: true });
   } else {
     stopSpeech();
     document.documentElement.lang = lang;
     document.title = chapter ? chapter.title + ' · ' + t.name : t.name;
     const brand = document.querySelector('#brand');
-    brand.textContent = t.name;
+    brand.textContent = chapter ? '← ' + t.back : t.name;
     brand.href = url({ lang });
     languages.setAttribute('aria-label', t.language);
     app.replaceChildren(...(chapter ? [read(view, turn)] : home(view)));
-    const folder = localeFolders[lang];
-    footer.replaceChildren(
-      anchor(t.markdown, repo + (chapter?.source ?? folder + 'README.md')),
-      anchor(t.credits, repo + folder + 'reference/MEDIA.md'),
-    );
+    if (!chapter) {
+      footer.replaceChildren(...sourceLinks(view));
+      if (document.fullscreenElement === document.documentElement) document.exitFullscreen().catch(() => {});
+    }
     if (navigate) {
       window.scrollTo(0, 0);
       app.querySelector('h1')?.focus({ preventScroll: true });
@@ -345,12 +448,18 @@ function render(navigate = false) {
   currentView = view;
 }
 
-dialog.addEventListener('click', (event) => {
-  if (event.target === dialog) dialog.close();
+for (const modal of [dialog, chapterDialog]) {
+  modal.addEventListener('click', (event) => {
+    if (event.target === modal) modal.close();
+  });
+}
+document.addEventListener('fullscreenchange', () => {
+  const button = document.querySelector('#fullscreen-toggle');
+  if (button) updateFullscreenButton(button, currentView.t);
 });
 window.addEventListener('hashchange', () => render(true));
 window.addEventListener('keydown', (event) => {
-  if (dialog.open || !currentView.chapter || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  if (dialog.open || chapterDialog.open || !currentView.chapter || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
   if (!['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
   const destination = pageDestination(currentView, event.key === 'ArrowLeft' ? -1 : 1);
   if (!destination) return;
