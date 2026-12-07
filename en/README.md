@@ -2,9 +2,11 @@
 
 [简体中文](../README.md) · **English** · [繁體中文](../zh-Hant/README.md)
 
+[Open the web comic](https://owen-leehx.github.io/zelda-story-chronicle/#lang=en)
+
 Hyrule's story begins with three goddesses creating the world. It branches into three histories at *Ocarina of Time*. Later games follow a kingdom in decline, survivors sailing toward a new homeland, and a war whose consequences reach from the distant past into the present.
 
-This guide follows the stories in chronological order. Each chapter introduces the main characters, explains what happens, and connects the events to later games. Screenshots from remakes are labeled. **Contains major story and ending spoilers.**
+This guide follows the stories in chronological order. Each chapter introduces the main characters, explains what happens, and connects the events to later games. Screenshots from remakes are labeled. Read the numbered panels in order. Each image is followed by its narration, and the chapter’s cast appears at the end. **Contains major story and ending spoilers.**
 
 ![The Triforce in Ocarina of Time](../assets/official/ocarina-triforce.webp)
 
