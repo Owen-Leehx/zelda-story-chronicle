@@ -111,6 +111,15 @@
 | 魔王加侬多夫（王国之泪） | [tears-demon-king.webp](../assets/official/tears-demon-king.webp) | [任天堂](https://www.nintendo.com/hk/character/zelda/chronicle/index.html) |
 | 黑龙 | [demon-dragon.webp](../assets/characters/demon-dragon.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Demon_Dragon_Introduction.png) |
 | 小守护者泰拉科 | [terrako.webp](../assets/characters/terrako.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:AoC_Terrako_Model.png) |
+| 英帕（御天之剑） | [impa-skyward.webp](../assets/characters/impa-skyward.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:SSHD_Impa_and_Zelda_Earth_Spring.jpg) · [原图](https://cdn.wikimg.net/en/zeldawiki/images/4/46/SSHD_Impa_and_Zelda_Earth_Spring.jpg) |
+| 德库树长老（时之笛） | [deku-tree-oot.webp](../assets/characters/deku-tree-oot.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:Great_Deku_Tree_OoT3D.jpg) · [原图](https://cdn.wikimg.net/en/zeldawiki/images/b/b6/Great_Deku_Tree_OoT3D.jpg) |
+| 努尔 | [null.webp](../assets/characters/null.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:EoW_Null_Introduction.png) · [原图](https://cdn.wikimg.net/en/zeldawiki/images/e/e5/EoW_Null_Introduction.png) |
+| 面具商 | [mask-salesman.webp](../assets/characters/mask-salesman.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:MM_Happy_Mask_Salesman_Pleading.png) · [原图](https://cdn.wikimg.net/en/zeldawiki/images/1/1f/MM_Happy_Mask_Salesman_Pleading.png) |
+| 普尔亚 | [purah.webp](../assets/characters/purah.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Purah_Introduction.png) · Tartine · [原图](https://cdn.wikimg.net/en/zeldawiki/images/6/67/TotK_Purah_Introduction.png) |
+| 丘栗 | [tulin.webp](../assets/characters/tulin.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Tulin_Introduction.png) · [原图](https://cdn.wikimg.net/en/zeldawiki/images/9/96/TotK_Tulin_Introduction.png) |
+| 阿沅 | [yunobo.webp](../assets/characters/yunobo.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Yunobo_Introduction.png) · [原图](https://cdn.wikimg.net/en/zeldawiki/images/f/f0/TotK_Yunobo_Introduction.png) |
+| 希多 | [sidon.webp](../assets/characters/sidon.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Sidon_Introduction.png) · [原图](https://cdn.wikimg.net/en/zeldawiki/images/5/56/TotK_Sidon_Introduction.png) |
+| 露珠 | [riju.webp](../assets/characters/riju.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Riju_Introduction.png) · [原图](https://cdn.wikimg.net/en/zeldawiki/images/f/f3/TotK_Riju_Introduction.png) |
 
 ## 分镜图
 

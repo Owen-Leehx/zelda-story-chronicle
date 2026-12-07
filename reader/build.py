@@ -46,17 +46,20 @@ def parse_chapter(source):
             for panel in re.split(r'(?=^### )', body, flags=re.M):
                 if not panel.strip():
                     continue
-                headline, picture, narration, *related = re.split(r'\n\n+', panel.strip())
+                headline, picture, *paragraphs = re.split(r'\n\n+', panel.strip())
+                related = paragraphs.pop() if paragraphs and paragraphs[-1].startswith('[') else ''
+                if not paragraphs:
+                    raise ValueError(f'{source}: missing narration for {headline}')
                 number, label = TITLE.fullmatch(headline).groups()
                 chapter['panels'].append({
                     'number': int(number),
                     'section': title,
                     'title': label,
                     'image': figure(source, IMAGE.fullmatch(picture)),
-                    'text': narration,
+                    'paragraphs': paragraphs,
                     'related': [
                         {'label': name, 'chapter': Path(path).stem}
-                        for name, path in LINK.findall('\n'.join(related))
+                        for name, path in LINK.findall(related)
                     ],
                 })
         elif cards := CARD.findall(body):

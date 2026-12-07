@@ -121,7 +121,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   padding: 1rem 1.2rem;
 }
 .panel h3 { font-size: clamp(1.18rem, 2.2vw, 1.65rem); line-height: 1.22; margin-bottom: 0.33rem; }
-.panel p { font-size: 0.98rem; }
+.panel p { font-size: 0.98rem; }\n.panel p + p { margin-top: 0.72rem; }
 .related { margin-top: 0.75rem; display: flex; flex-wrap: wrap; gap: 0.4rem 0.8rem; font-size: 0.85rem; }
 .single-panel { margin: 2rem auto 0; max-width: 56rem; scroll-margin-top: 0.75rem; }
 .single-panel .panel img { max-height: min(44vh, 28rem); }

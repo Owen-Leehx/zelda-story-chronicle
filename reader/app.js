@@ -181,7 +181,7 @@ function chapterPage(view, turn) {
     element('figcaption', {},
       element('div', {},
         element('h3', { tabindex: '-1' }, ...mentions(entry.title)),
-        element('p', {}, ...mentions(entry.text)),
+        ...entry.paragraphs.map((paragraph) => element('p', {}, ...mentions(paragraph))),
         entry.related.length ? element('div', { class: 'related' }, ...entry.related.map(
           (link) => anchor(link.label, url({ lang, chapter: link.chapter })))) : null,
       ),
@@ -242,7 +242,7 @@ function speechButton(chapter, lang, t) {
       return;
     }
     const run = narrationRun;
-    const queue = chapter.panels.values();
+    const queue = chapter.panels.flatMap(({ title, paragraphs }) => [title, ...paragraphs]).values();
     const voiceLanguage = { 'zh-Hans': 'zh-CN', 'zh-Hant': 'zh-TW', en: 'en' }[lang];
     const voices = synth.getVoices();
     const voice = voices.find((option) => option.lang === voiceLanguage)
@@ -254,8 +254,7 @@ function speechButton(chapter, lang, t) {
         setReading(false);
         return;
       }
-      const separator = lang === 'en' ? '. ' : '。';
-      const speech = new SpeechSynthesisUtterance(value.title + separator + value.text);
+      const speech = new SpeechSynthesisUtterance(value);
       speech.lang = voiceLanguage;
       if (voice) speech.voice = voice;
       speech.onend = readNext;

@@ -111,6 +111,15 @@ Character profiles use Nintendo images and community files with documented sourc
 | Ganondorf (Tears of the Kingdom) | [tears-demon-king.webp](../../assets/official/tears-demon-king.webp) | [Nintendo](https://www.nintendo.com/hk/character/zelda/chronicle/index.html) |
 | Demon Dragon | [demon-dragon.webp](../../assets/characters/demon-dragon.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Demon_Dragon_Introduction.png) |
 | Terrako | [terrako.webp](../../assets/characters/terrako.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:AoC_Terrako_Model.png) |
+| Impa (Skyward Sword) | [impa-skyward.webp](../../assets/characters/impa-skyward.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:SSHD_Impa_and_Zelda_Earth_Spring.jpg) · [Image file](https://cdn.wikimg.net/en/zeldawiki/images/4/46/SSHD_Impa_and_Zelda_Earth_Spring.jpg) |
+| Great Deku Tree (Ocarina of Time) | [deku-tree-oot.webp](../../assets/characters/deku-tree-oot.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:Great_Deku_Tree_OoT3D.jpg) · [Image file](https://cdn.wikimg.net/en/zeldawiki/images/b/b6/Great_Deku_Tree_OoT3D.jpg) |
+| Null | [null.webp](../../assets/characters/null.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:EoW_Null_Introduction.png) · [Image file](https://cdn.wikimg.net/en/zeldawiki/images/e/e5/EoW_Null_Introduction.png) |
+| Happy Mask Salesman | [mask-salesman.webp](../../assets/characters/mask-salesman.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:MM_Happy_Mask_Salesman_Pleading.png) · [Image file](https://cdn.wikimg.net/en/zeldawiki/images/1/1f/MM_Happy_Mask_Salesman_Pleading.png) |
+| Purah | [purah.webp](../../assets/characters/purah.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Purah_Introduction.png) · Tartine · [Image file](https://cdn.wikimg.net/en/zeldawiki/images/6/67/TotK_Purah_Introduction.png) |
+| Tulin | [tulin.webp](../../assets/characters/tulin.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Tulin_Introduction.png) · [Image file](https://cdn.wikimg.net/en/zeldawiki/images/9/96/TotK_Tulin_Introduction.png) |
+| Yunobo | [yunobo.webp](../../assets/characters/yunobo.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Yunobo_Introduction.png) · [Image file](https://cdn.wikimg.net/en/zeldawiki/images/f/f0/TotK_Yunobo_Introduction.png) |
+| Sidon | [sidon.webp](../../assets/characters/sidon.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Sidon_Introduction.png) · [Image file](https://cdn.wikimg.net/en/zeldawiki/images/5/56/TotK_Sidon_Introduction.png) |
+| Riju | [riju.webp](../../assets/characters/riju.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Riju_Introduction.png) · [Image file](https://cdn.wikimg.net/en/zeldawiki/images/f/f3/TotK_Riju_Introduction.png) |
 
 ## Scene Panels
 
