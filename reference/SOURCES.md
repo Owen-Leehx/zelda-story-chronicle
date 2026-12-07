@@ -1,5 +1,7 @@
 # 资料与版本说明
 
+**简体中文** · [English](../en/reference/SOURCES.md) · [繁體中文](../zh-Hant/reference/SOURCES.md)
+
 ## 官方资料
 
 - [任天堂香港周年编年史](https://www.nintendo.com/hk/character/zelda/chronicle/index.html)用于确认分岔及作品顺序。例如《织梦岛》排在两部神谕之前，《智慧的再现》位于《三角神力三剑士》与初代之间。

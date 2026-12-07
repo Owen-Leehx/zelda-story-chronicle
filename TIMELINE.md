@@ -1,5 +1,7 @@
 # 海拉鲁时间线与作品索引
 
+**简体中文** · [English](en/TIMELINE.md) · [繁體中文](zh-Hant/TIMELINE.md)
+
 下表按作品所处的故事时代分组。同一行从左往右阅读。《时之笛》中的少年与成年阶段属于同一次冒险。童年线和成年线的分歧来自结尾林克被送回过去后，两边各自继续发生的事。勇者败北线则从加侬多夫打败时之勇者的另一结果开始。 [任天堂香港编年史](https://www.nintendo.com/hk/character/zelda/chronicle/index.html) · [任天堂英国编年史](https://www.nintendo.com/en-gb/Campaigns/The-Legend-of-Zelda-40th-Anniversary/The-Legend-of-Zelda-40th-Anniversary-Chronicle-3214722.html)
 
 | 历史 | 作品顺序 | 与下一部作品的关系 |
