@@ -120,6 +120,10 @@
 | 阿沅 | [yunobo.webp](../assets/characters/yunobo.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Yunobo_Introduction.png) · [原图](https://cdn.wikimg.net/en/zeldawiki/images/f/f0/TotK_Yunobo_Introduction.png) |
 | 希多 | [sidon.webp](../assets/characters/sidon.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Sidon_Introduction.png) · [原图](https://cdn.wikimg.net/en/zeldawiki/images/5/56/TotK_Sidon_Introduction.png) |
 | 露珠 | [riju.webp](../assets/characters/riju.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Riju_Introduction.png) · [原图](https://cdn.wikimg.net/en/zeldawiki/images/f/f3/TotK_Riju_Introduction.png) |
+| 加侬（初代） | [zelda-nes.webp](../assets/official/zelda-nes.webp) | [任天堂编年史](https://www.nintendo.com/hk/character/zelda/chronicle/index.html) |
+| 加侬多夫（黄昏公主） | [ganondorf-twilight.png](../assets/characters/ganondorf-twilight.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TPHD_Ganondorf_Throne_Room_3.png) · [原图](https://cdn.wikimg.net/en/zeldawiki/images/6/6b/TPHD_Ganondorf_Throne_Room_3.png) |
+| 林克（王国之泪） | [link-totk.jpg](../assets/characters/link-totk.jpg) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Link_Confused_Promotional_Screenshot.jpg) · [原图](https://cdn.wikimg.net/en/zeldawiki/images/6/64/TotK_Link_Confused_Promotional_Screenshot.jpg) |
+| 塞尔达（王国之泪） | [zelda-totk.png](../assets/characters/zelda-totk.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Zelda_Introduction.png) · [原图](https://cdn.wikimg.net/en/zeldawiki/images/b/b8/TotK_Zelda_Introduction.png) |
 
 ## 分镜图
 

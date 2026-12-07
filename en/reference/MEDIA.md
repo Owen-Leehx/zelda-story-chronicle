@@ -120,6 +120,10 @@ Character profiles use Nintendo images and community files with documented sourc
 | Yunobo | [yunobo.webp](../../assets/characters/yunobo.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Yunobo_Introduction.png) · [Image file](https://cdn.wikimg.net/en/zeldawiki/images/f/f0/TotK_Yunobo_Introduction.png) |
 | Sidon | [sidon.webp](../../assets/characters/sidon.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Sidon_Introduction.png) · [Image file](https://cdn.wikimg.net/en/zeldawiki/images/5/56/TotK_Sidon_Introduction.png) |
 | Riju | [riju.webp](../../assets/characters/riju.webp) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Riju_Introduction.png) · [Image file](https://cdn.wikimg.net/en/zeldawiki/images/f/f3/TotK_Riju_Introduction.png) |
+| Ganon (The Legend of Zelda) | [zelda-nes.webp](../../assets/official/zelda-nes.webp) | [Nintendo chronicle](https://www.nintendo.com/hk/character/zelda/chronicle/index.html) |
+| Ganondorf (Twilight Princess) | [ganondorf-twilight.png](../../assets/characters/ganondorf-twilight.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TPHD_Ganondorf_Throne_Room_3.png) · [Image file](https://cdn.wikimg.net/en/zeldawiki/images/6/6b/TPHD_Ganondorf_Throne_Room_3.png) |
+| Link (Tears of the Kingdom) | [link-totk.jpg](../../assets/characters/link-totk.jpg) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Link_Confused_Promotional_Screenshot.jpg) · [Image file](https://cdn.wikimg.net/en/zeldawiki/images/6/64/TotK_Link_Confused_Promotional_Screenshot.jpg) |
+| Zelda (Tears of the Kingdom) | [zelda-totk.png](../../assets/characters/zelda-totk.png) | [Zelda Wiki](https://zeldawiki.wiki/wiki/File:TotK_Zelda_Introduction.png) · [Image file](https://cdn.wikimg.net/en/zeldawiki/images/b/b8/TotK_Zelda_Introduction.png) |
 
 ## Scene Panels
 

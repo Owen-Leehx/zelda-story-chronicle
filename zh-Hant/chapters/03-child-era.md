@@ -63,6 +63,7 @@
 | <img src="../../assets/official/majoras-mask.webp" height="105" alt="骷髏小子"><br><strong>骷髏小子</strong><br><sub>戴上魔吉拉的面具後襲擊林克，把他引到塔爾米納。</sub> | <img src="../../assets/characters/darmani.webp" height="105" alt="達爾馬尼"><br><strong>達爾馬尼</strong><br><sub>已故的高隆族勇士，面具讓林克繼承他的形態。</sub> | <img src="../../assets/characters/mikau.webp" height="105" alt="米卡烏"><br><strong>米卡烏</strong><br><sub>卓拉族樂手，林克借他的面具在海裡行動。</sub> |
 | <img src="../../assets/characters/four-giants.webp" height="105" alt="四位巨人"><br><strong>四位巨人</strong><br><sub>塔爾米納的守護者，在最後一天撐住墜落的月亮。</sub> | <img src="../../assets/official/twilight-zant.webp" height="105" alt="贊特"><br><strong>贊特</strong><br><sub>得到加儂多夫的力量後奪取影之世界，把黃昏擴散到海拉魯。</sub> | <img src="../../assets/characters/midna.webp" height="105" alt="米德娜"><br><strong>米德娜</strong><br><sub>受詛咒的影之世界統治者，與化為狼的林克聯手奪回王國。</sub> |
 | <img src="../../assets/official/four-swords-adventures.webp" height="105" alt="魔獸加儂（四支劍＋）"><br><strong>魔獸加儂（四支劍＋）</strong><br><sub>這一時代的加儂多夫奪走三叉戟化成魔獸，最後被四支劍封印。</sub> | <img src="../../assets/characters/shadow-link.webp" height="105" alt="黑暗林克"><br><strong>黑暗林克</strong><br><sub>帶走守護海拉魯的巫女，使林克拔出四支劍，也讓瓦蒂脫困。</sub> | <img src="../../assets/characters/mask-salesman.webp" height="105" alt="面具商"><br><strong>面具商</strong><br><sub>魔吉拉麵具失竊後追到塔爾米納的旅人。他教林克解除變形的曲子，請林克奪回失物。</sub> |
+| <img src="../../assets/characters/ganondorf-twilight.png" height="105" alt="加儂多夫（黃昏公主）"><br><strong>加儂多夫（黃昏公主）</strong><br><sub>賢者用影之鏡將他放逐。他把力量借給贊特，藉機重返海拉魯。</sub> |   |   |
 
 ## 玩家補充畫面
 

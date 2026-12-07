@@ -101,6 +101,7 @@
 | <img src="../../assets/characters/hilda.webp" height="105" alt="希爾達"><br><strong>希爾達</strong><br><sub>洛拉爾的公主，希望借另一座王國的三角神力拯救故土。</sub> | <img src="../../assets/characters/styla.webp" height="105" alt="史黛拉"><br><strong>史黛拉</strong><br><sub>受到魔女詛咒的公主，三名勇者並肩合作才解除她的詛咒。</sub> | <img src="../../assets/characters/tri.webp" height="105" alt="托力"><br><strong>托力</strong><br><sub>把托力之杖交給薩爾達的妖精，幫助她穿過裂縫尋找失蹤者。</sub> |
 | <img src="../../assets/characters/zelda-echoes.webp" height="105" alt="薩爾達（智慧的再現）"><br><strong>薩爾達（智慧的再現）</strong><br><sub>裂縫吞沒林克和國王后，她借托力的力量尋找失蹤者。</sub> | <img src="../../assets/characters/link-echoes.webp" height="105" alt="林克（智慧的再現）"><br><strong>林克（智慧的再現）</strong><br><sub>在開場救出薩爾達，隨後被裂縫吞沒，最終再次與她並肩。</sub> | <img src="../../assets/characters/impa.webp" height="105" alt="英帕（初代）"><br><strong>英帕（初代）</strong><br><sub>奉薩爾達之命尋找援手的侍女，把三角神力碎片的任務托付給林克。</sub> |
 | <img src="../../assets/official/zelda-ii.webp" height="105" alt="沉睡的薩爾達"><br><strong>沉睡的薩爾達</strong><br><sub>來自較早時代的公主，林克通過宮殿試煉後才能喚醒她。</sub> | <img src="../../assets/characters/zelda-first.webp" height="105" alt="薩爾達（初代）"><br><strong>薩爾達（初代）</strong><br><sub>把智慧三角神力拆成八片交由各地的迷宮隱藏，以免加儂奪走全套神力。</sub> | <img src="../../assets/characters/null.webp" height="105" alt="努爾"><br><strong>努爾</strong><br><sub>被三位女神限制在世界之下的存在。它製造裂縫，企圖讓海拉魯重新歸於空無。</sub> |
+| <img src="../../assets/official/zelda-nes.webp" height="105" alt="加儂（初代）"><br><strong>加儂（初代）</strong><br><sub>奪走力量三角神力並囚禁薩爾達。林克在死亡之山與他決戰。</sub> |   |   |
 
 ## 畫面與資料
 

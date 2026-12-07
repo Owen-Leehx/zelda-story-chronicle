@@ -1,24 +1,28 @@
 'use strict';
 
 const library = window.zeldaChapters;
+const portraits = Object.fromEntries(Object.entries(library).map(([lang, chapters]) => [
+  lang,
+  new Map(chapters.flatMap((chapter) => chapter.cast.map((card) => [card.image, card]))),
+]));
 const copy = {
   'zh-Hans': {
     name: '海拉鲁编年史', intro: '从创世、时间分岔，到海拉鲁最后一战。沿着游戏画面，重走林克与塞尔达的故事。', language: '切换语言',
-    start: '从第一章开始', chapters: '章节目录', frame: '分镜', chapter: '第 {n} 章', pages: '翻页', profileClose: '关闭人物简介', details: '人物与资料', close: '关闭', caption: '旁白',
+    start: '从第一章开始', chapters: '章节目录', frame: '分镜', chapter: '第 {n} 章', pages: '翻页', profileClose: '关闭人物简介', details: '人物与资料', options: '阅读选项', sceneCast: '本格人物', close: '关闭', caption: '旁白与人物',
     fullscreen: '全屏', exitFullscreen: '退出全屏', fullscreenUnavailable: '此浏览器未开启系统全屏。',
     speech: '朗读本章', stop: '停止朗读', previous: '上一页', next: '下一页',
     credits: '场景与人物图源', markdown: '阅读 Markdown', spoiler: '正文包含主线与结局剧透。', back: '返回目录',
   },
   'zh-Hant': {
     name: '海拉魯編年史', intro: '從創世、時間分岔，到海拉魯最後一戰。沿著遊戲畫面，重走林克與薩爾達的故事。', language: '切換語言',
-    start: '從第一章開始', chapters: '章節目錄', frame: '分鏡', chapter: '第 {n} 章', pages: '翻頁', profileClose: '關閉人物簡介', details: '人物與資料', close: '關閉', caption: '旁白',
+    start: '從第一章開始', chapters: '章節目錄', frame: '分鏡', chapter: '第 {n} 章', pages: '翻頁', profileClose: '關閉人物簡介', details: '人物與資料', options: '閱讀選項', sceneCast: '本格人物', close: '關閉', caption: '旁白與人物',
     fullscreen: '全螢幕', exitFullscreen: '離開全螢幕', fullscreenUnavailable: '此瀏覽器未開啟系統全螢幕。',
     speech: '朗讀本章', stop: '停止朗讀', previous: '上一頁', next: '下一頁',
     credits: '場景與人物圖源', markdown: '閱讀 Markdown', spoiler: '正文包含主線與結局劇透。', back: '返回目錄',
   },
   en: {
     name: 'The Hyrule Chronicle', intro: 'From the birth of Hyrule to its divided timelines and final battles. Follow Link and Zelda through scenes from the games.', language: 'Change language',
-    start: 'Start reading', chapters: 'Chapters', frame: 'Panels', chapter: 'Chapter {n}', pages: 'Turn pages', profileClose: 'Close character profile', details: 'Cast & sources', close: 'Close', caption: 'Narration',
+    start: 'Start reading', chapters: 'Chapters', frame: 'Panels', chapter: 'Chapter {n}', pages: 'Turn pages', profileClose: 'Close character profile', details: 'Cast & sources', options: 'Reading options', sceneCast: 'Characters in this scene', close: 'Close', caption: 'Narration & portraits',
     fullscreen: 'Fullscreen', exitFullscreen: 'Exit fullscreen', fullscreenUnavailable: 'System fullscreen is unavailable in this browser.',
     speech: 'Read chapter aloud', stop: 'Stop reading', previous: 'Previous page', next: 'Next page',
     credits: 'Image credits', markdown: 'Read the Markdown', spoiler: 'Contains story and ending spoilers.', back: 'Back to chapters',
@@ -39,6 +43,7 @@ const footer = document.querySelector('#footer');
 const languages = document.querySelector('#languages');
 const dialog = document.querySelector('#character-dialog');
 const chapterDialog = document.querySelector('#chapter-dialog');
+const readingDialog = document.querySelector('#reading-dialog');
 const synth = window.speechSynthesis;
 let narrationRun = 0;
 let currentView;
@@ -204,6 +209,23 @@ function supportSwipe(art, view) {
   });
 }
 
+function sceneCast(entry, lang, t) {
+  return element('ul', { class: 'scene-cast', 'aria-label': t.sceneCast },
+    ...entry.castImages.map((src) => {
+      const card = portraits[lang].get(src);
+      const button = profileButton(card, t, 'scene-profile',
+        element('span', { class: 'scene-portrait' }, image(src, '')),
+        element('span', { class: 'scene-profile-text' },
+          element('strong', {}, card.name),
+          element('span', { class: 'scene-profile-note' }, card.text),
+        ),
+      );
+      button.setAttribute('aria-label', card.name);
+      return element('li', {}, button);
+    }),
+  );
+}
+
 function chapterPage(view, turn) {
   const { chapter, panel, lang, t } = view;
   const entry = chapter.panels[panel - 1];
@@ -214,7 +236,8 @@ function chapterPage(view, turn) {
   sceneImage.draggable = false;
   const artwork = element('div', { class: 'scene-artwork', tabindex: '-1' }, sceneImage);
   supportSwipe(artwork, view);
-  const caption = element('figcaption', { id: 'narration', tabindex: '0', 'aria-labelledby': 'scene-title' },
+  const caption = element('figcaption', { id: 'narration' },
+    sceneCast(entry, lang, t),
     element('div', { class: 'narration' },
       element('p', { class: 'scene-section' }, entry.section),
       element('h2', { id: 'scene-title', tabindex: '-1' }, ...mentions(entry.title)),
@@ -225,23 +248,12 @@ function chapterPage(view, turn) {
   );
   caption.hidden = !showNarration;
   const figure = element('figure', { class: 'panel book-leaf' }, artwork, caption);
-  const captionToggle = element('button', {
-    type: 'button', class: 'button narration-toggle', 'aria-controls': caption.id, 'aria-pressed': String(showNarration),
-  }, t.caption);
-  captionToggle.addEventListener('click', () => {
-    showNarration = !showNarration;
-    caption.hidden = !showNarration;
-    captionToggle.setAttribute('aria-pressed', String(showNarration));
-  });
   const book = element('div', { class: turn ? 'book-stage turn-' + turn : 'book-stage' }, figure);
   return element('section', { class: 'single-panel', id: 'story-page', 'aria-label': t.frame },
     book,
     element('nav', { class: 'paging', 'aria-label': t.pages },
       previous ? anchor('← ' + t.previous, previous, 'button') : element('button', { class: 'button', disabled: '' }, '← ' + t.previous),
-      element('div', { class: 'page-progress' },
-        element('span', { class: 'frame-count' }, frameNumber(panel) + ' / ' + frameNumber(chapter.panels.length)),
-        captionToggle,
-      ),
+      element('span', { class: 'frame-count' }, frameNumber(panel) + ' / ' + frameNumber(chapter.panels.length)),
       next ? anchor(t.next + ' →', next, 'button') : element('button', { class: 'button', disabled: '' }, t.next + ' →'),
     ),
   );
@@ -327,6 +339,7 @@ function chapterDetails(view) {
     type: 'button', class: 'button', 'aria-haspopup': 'dialog', 'aria-controls': chapterDialog.id,
   }, t.details);
   button.addEventListener('click', () => {
+    readingDialog.close();
     chapterDialog.replaceChildren(
       element('header', { class: 'chapter-dialog-header' },
         element('h2', { id: 'chapter-dialog-title' }, t.details),
@@ -366,6 +379,7 @@ function fullscreenControl(t) {
       } else {
         await document.documentElement.requestFullscreen({ navigationUI: 'hide' });
       }
+      readingDialog.close();
     } catch {
       status.textContent = t.fullscreenUnavailable;
     }
@@ -373,19 +387,59 @@ function fullscreenControl(t) {
   return element('div', { class: 'fullscreen-control' }, button, status);
 }
 
+function narrationControl(t) {
+  const button = element('button', {
+    type: 'button', class: 'button', 'aria-controls': 'narration', 'aria-pressed': String(showNarration),
+  }, t.caption);
+  button.addEventListener('click', () => {
+    showNarration = !showNarration;
+    document.querySelector('#narration').hidden = !showNarration;
+    button.setAttribute('aria-pressed', String(showNarration));
+    readingDialog.close();
+  });
+  return button;
+}
+
+function readingOptions(view) {
+  const { lang, chapter, t } = view;
+  const button = element('button', {
+    type: 'button', class: 'reading-options', 'aria-haspopup': 'dialog', 'aria-controls': readingDialog.id,
+  }, t.options);
+  const listen = synth && typeof SpeechSynthesisUtterance === 'function' ? speechButton(chapter, lang, t) : null;
+  listen?.addEventListener('click', () => readingDialog.close());
+  const actions = element('div', { class: 'reader-tools' },
+    chapterDetails(view),
+    listen,
+    narrationControl(t),
+    fullscreenControl(t),
+  );
+  button.addEventListener('click', () => {
+    const translations = [...languages.querySelectorAll('a')].map((link) =>
+      anchor(link.textContent, url({ lang: link.lang, chapter: chapter.id, panel: currentView.panel }), null, {
+        lang: link.lang, 'aria-current': String(link.lang === lang),
+      }));
+    readingDialog.replaceChildren(
+      element('header', { class: 'chapter-dialog-header' },
+        element('h2', { id: 'reading-dialog-title' }, t.options),
+        closeButton(readingDialog, t.close),
+      ),
+      element('div', { class: 'reading-dialog-body' },
+        actions,
+        element('nav', { class: 'reader-languages', 'aria-label': t.language }, ...translations),
+      ),
+    );
+    readingDialog.showModal();
+  });
+  return button;
+}
+
 function read(view, turn) {
-  const { lang, chapter, index, t } = view;
+  const { lang, chapter, t } = view;
   return element('article', { class: 'reader' },
     element('header', { class: 'article-header' },
-      element('div', { class: 'chapter-heading' },
-        element('span', { class: 'chapter-label' }, t.chapter.replace('{n}', index + 1)),
-        element('h1', { tabindex: '-1' }, chapter.title),
-      ),
-      element('div', { class: 'reader-tools' },
-        chapterDetails(view),
-        synth && typeof SpeechSynthesisUtterance === 'function' ? speechButton(chapter, lang, t) : null,
-        fullscreenControl(t),
-      ),
+      anchor('← ' + t.back, url({ lang }), 'back'),
+      element('h1', { tabindex: '-1' }, chapter.title),
+      readingOptions(view),
     ),
     chapterPage(view, turn),
   );
@@ -411,22 +465,24 @@ function preloadNeighbors({ chapter, panel }) {
 
 function render(navigate = false) {
   const view = state();
-  const { lang, chapter, t, panel } = view;
+  const { lang, chapter, t } = view;
   const turn = pageTurn(currentView, view);
   if (dialog.open) dialog.close();
   if (chapterDialog.open) chapterDialog.close();
+  if (readingDialog.open) readingDialog.close();
   document.body.classList.toggle('reading', Boolean(chapter));
 
   if (turn && currentView.chapter === chapter) {
     const page = chapterPage(view, turn);
     document.querySelector('#story-page').replaceWith(page);
+    window.scrollTo(0, 0);
     page.querySelector(showNarration ? '#scene-title' : '.scene-artwork').focus({ preventScroll: true });
   } else {
     stopSpeech();
     document.documentElement.lang = lang;
     document.title = chapter ? chapter.title + ' · ' + t.name : t.name;
     const brand = document.querySelector('#brand');
-    brand.textContent = chapter ? '← ' + t.back : t.name;
+    brand.textContent = t.name;
     brand.href = url({ lang });
     languages.setAttribute('aria-label', t.language);
     app.replaceChildren(...(chapter ? [read(view, turn)] : home(view)));
@@ -441,14 +497,14 @@ function render(navigate = false) {
   }
 
   for (const link of languages.querySelectorAll('a')) {
-    link.href = url({ lang: link.lang, chapter: chapter?.id, panel });
+    link.href = url({ lang: link.lang });
     link.setAttribute('aria-current', String(link.lang === lang));
   }
   preloadNeighbors(view);
   currentView = view;
 }
 
-for (const modal of [dialog, chapterDialog]) {
+for (const modal of [dialog, chapterDialog, readingDialog]) {
   modal.addEventListener('click', (event) => {
     if (event.target === modal) modal.close();
   });
@@ -459,7 +515,7 @@ document.addEventListener('fullscreenchange', () => {
 });
 window.addEventListener('hashchange', () => render(true));
 window.addEventListener('keydown', (event) => {
-  if (dialog.open || chapterDialog.open || !currentView.chapter || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  if (dialog.open || chapterDialog.open || readingDialog.open || !currentView.chapter || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
   if (!['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
   const destination = pageDestination(currentView, event.key === 'ArrowLeft' ? -1 : 1);
   if (!destination) return;

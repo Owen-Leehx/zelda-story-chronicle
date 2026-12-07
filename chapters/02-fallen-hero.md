@@ -101,6 +101,7 @@
 | <img src="../assets/characters/hilda.webp" height="105" alt="希尔达"><br><strong>希尔达</strong><br><sub>洛拉尔的公主，希望借另一座王国的三角神力拯救故土。</sub> | <img src="../assets/characters/styla.webp" height="105" alt="史黛拉"><br><strong>史黛拉</strong><br><sub>受到魔女诅咒的公主，三名勇者并肩合作才解除她的诅咒。</sub> | <img src="../assets/characters/tri.webp" height="105" alt="托力"><br><strong>托力</strong><br><sub>把托力之杖交给塞尔达的妖精，帮助她穿过裂缝寻找失踪者。</sub> |
 | <img src="../assets/characters/zelda-echoes.webp" height="105" alt="塞尔达（智慧的再现）"><br><strong>塞尔达（智慧的再现）</strong><br><sub>裂缝吞没林克和国王后，她借托力的力量寻找失踪者。</sub> | <img src="../assets/characters/link-echoes.webp" height="105" alt="林克（智慧的再现）"><br><strong>林克（智慧的再现）</strong><br><sub>在开场救出塞尔达，随后被裂缝吞没，最终再次与她并肩。</sub> | <img src="../assets/characters/impa.webp" height="105" alt="英帕（初代）"><br><strong>英帕（初代）</strong><br><sub>奉塞尔达之命寻找援手的侍女，把三角神力碎片的任务托付给林克。</sub> |
 | <img src="../assets/official/zelda-ii.webp" height="105" alt="沉睡的塞尔达"><br><strong>沉睡的塞尔达</strong><br><sub>来自较早时代的公主，林克通过宫殿试炼后才能唤醒她。</sub> | <img src="../assets/characters/zelda-first.webp" height="105" alt="塞尔达（初代）"><br><strong>塞尔达（初代）</strong><br><sub>把智慧三角神力拆成八片交由各地的迷宫隐藏，以免加侬夺走全套神力。</sub> | <img src="../assets/characters/null.webp" height="105" alt="努尔"><br><strong>努尔</strong><br><sub>被三位女神限制在世界之下的存在。它制造裂缝，企图让海拉鲁重新归于空无。</sub> |
+| <img src="../assets/official/zelda-nes.webp" height="105" alt="加侬（初代）"><br><strong>加侬（初代）</strong><br><sub>夺走力量三角神力并囚禁塞尔达。林克在死亡之山与他决战。</sub> |   |   |
 
 ## 画面与资料
 

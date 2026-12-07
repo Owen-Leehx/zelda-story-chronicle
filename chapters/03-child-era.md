@@ -63,6 +63,7 @@
 | <img src="../assets/official/majoras-mask.webp" height="105" alt="骷髅小子"><br><strong>骷髅小子</strong><br><sub>戴上魔吉拉的面具后袭击林克，把他引到塔尔米纳。</sub> | <img src="../assets/characters/darmani.webp" height="105" alt="达尔马尼"><br><strong>达尔马尼</strong><br><sub>已故的高隆族勇士，面具让林克继承他的形态。</sub> | <img src="../assets/characters/mikau.webp" height="105" alt="米卡乌"><br><strong>米卡乌</strong><br><sub>卓拉族乐手，林克借他的面具在海里行动。</sub> |
 | <img src="../assets/characters/four-giants.webp" height="105" alt="四位巨人"><br><strong>四位巨人</strong><br><sub>塔尔米纳的守护者，在最后一天撑住坠落的月亮。</sub> | <img src="../assets/official/twilight-zant.webp" height="105" alt="赞特"><br><strong>赞特</strong><br><sub>得到加侬多夫的力量后夺取影之世界，把黄昏扩散到海拉鲁。</sub> | <img src="../assets/characters/midna.webp" height="105" alt="米德娜"><br><strong>米德娜</strong><br><sub>受诅咒的影之世界统治者，与化为狼的林克联手夺回王国。</sub> |
 | <img src="../assets/official/four-swords-adventures.webp" height="105" alt="魔兽加侬（四支剑＋）"><br><strong>魔兽加侬（四支剑＋）</strong><br><sub>这一时代的加侬多夫夺走三叉戟化成魔兽，最后被四支剑封印。</sub> | <img src="../assets/characters/shadow-link.webp" height="105" alt="黑暗林克"><br><strong>黑暗林克</strong><br><sub>带走守护海拉鲁的巫女，使林克拔出四支剑，也让瓦蒂脱困。</sub> | <img src="../assets/characters/mask-salesman.webp" height="105" alt="面具商"><br><strong>面具商</strong><br><sub>魔吉拉面具失窃后追到塔尔米纳的旅人。他教林克解除变形的曲子，请林克夺回失物。</sub> |
+| <img src="../assets/characters/ganondorf-twilight.png" height="105" alt="加侬多夫（黄昏公主）"><br><strong>加侬多夫（黄昏公主）</strong><br><sub>贤者用影之镜将他放逐。他把力量借给赞特，借机重返海拉鲁。</sub> |   |   |
 
 ## 玩家补充画面
 

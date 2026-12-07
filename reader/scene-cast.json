@@ -1,0 +1,56 @@
+{
+  "01-origin": [
+    ["goddesses", "hylia"],
+    ["link-skyward", "skyward-zelda"],
+    ["fi", "impa-skyward", "ghirahim"],
+    ["link-skyward", "skyward-zelda", "demise"],
+    ["four-swords", "ezlo"],
+    ["four-swords"],
+    ["deku-tree-oot", "navi", "zelda-oot"],
+    ["link-oot", "sheik", "ocarina-ganondorf"],
+    ["link-oot", "sheik", "ocarina-ganondorf"]
+  ],
+  "02-fallen-hero": [
+    ["ocarina-ganondorf", "sheik"],
+    ["agahnim", "zelda-past", "link-to-the-past"],
+    ["marin", "wind-fish"],
+    ["din-oracle", "onox"],
+    ["nayru-oracle", "veran", "twinrova"],
+    ["yuga", "hilda", "ravio"],
+    ["styla"],
+    ["zelda-echoes", "tri", "null"],
+    ["zelda-nes", "impa", "zelda-first"],
+    ["zelda-ii", "impa"]
+  ],
+  "03-child-era": [
+    ["majoras-mask", "mask-salesman"],
+    ["four-giants", "darmani", "mikau"],
+    ["ganondorf-twilight", "twilight-zant"],
+    ["twilight-zant", "midna"],
+    ["midna", "ganondorf-twilight"],
+    ["shadow-link", "four-swords-adventures", "four-swords"]
+  ],
+  "04-adult-era": [
+    ["king-daphnes"],
+    ["aryll", "tetra", "red-lions"],
+    ["king-daphnes", "tetra"],
+    ["tetra", "linebeck", "ciela"],
+    ["bellum", "linebeck", "ciela"],
+    ["link-spirit", "zelda-spirit"],
+    ["link-spirit", "zelda-spirit", "malladus"]
+  ],
+  "05-calamity-and-upheaval": [
+    ["rauru", "sonia", "mineru"],
+    ["rauru", "sonia", "tears-demon-king"],
+    ["rhoam", "breath-of-the-wild"],
+    ["link-zelda-botw", "mipha", "urbosa"],
+    ["link-zelda-botw", "rhoam"],
+    ["link-zelda-botw", "breath-of-the-wild"],
+    ["link-totk", "zelda-totk", "tears-demon-king"],
+    ["rauru", "mineru", "light-dragon"],
+    ["tulin", "yunobo", "sidon", "riju"],
+    ["link-totk", "light-dragon"],
+    ["light-dragon", "demon-dragon", "link-totk"],
+    ["link-totk", "zelda-totk", "rauru", "sonia"]
+  ]
+}
